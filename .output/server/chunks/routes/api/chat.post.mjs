@@ -482,6 +482,13 @@ const partners = [
     detail: "A successful technology choice starts with the operational problem, site conditions and the outcome required. T Triangle helps clarify the scope and coordinate a conversation about applicable ALCATRAZ products or support with the relevant supplier."
   }
 ];
+Array.from({ length: 17 }, (_, index) => {
+  const logoNumber = index + 7;
+  return {
+    image: `/images/oems${logoNumber}.webp`,
+    alt: `Additional OEM and technology partner logo ${index + 1}`
+  };
+});
 const markets = ["Oil & Gas", "Energy & Power", "Industrial & Manufacturing", "Marine & Offshore", "Construction & Process Industries"];
 
 const hits = /* @__PURE__ */ new Map();

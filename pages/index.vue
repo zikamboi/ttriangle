@@ -189,28 +189,6 @@ const steps = [
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section bg-brand-mist">
-      <div class="container-x">
-        <SectionHead
-          eyebrow="Projects"
-          title="Selected project work"
-          text="Project assignments across inspection, valve supply, safe isolation, construction and offshore operations."
-        />
-        <div class="space-y-16 sm:space-y-20">
-          <ProjectFeature v-for="(project, i) in projects.slice(0, 3)" :key="project.slug" :project="project" :index="i" />
-        </div>
-        <div class="mt-16 flex flex-col gap-6 bg-brand-dark p-8 text-white sm:flex-row sm:items-center sm:justify-between sm:p-10">
-          <div class="max-w-2xl">
-            <p class="eyebrow !text-white">More project work</p>
-            <h3 class="font-display text-3xl font-semibold uppercase !text-white sm:text-4xl">Explore the full project portfolio</h3>
-            <p class="mt-3 text-white/70">See more examples of the technical applications and project support we provide.</p>
-          </div>
-          <NuxtLink to="/projects/all" class="btn btn-red shrink-0">See More Projects</NuxtLink>
-        </div>
-      </div>
-    </section>
-
     <!-- CLIENTS -->
     <section class="section overflow-hidden">
       <div class="container-x">
@@ -221,24 +199,6 @@ const steps = [
           <div v-for="(image, i) in [...clientImages, ...clientImages]" :key="i" :aria-hidden="i >= clientImages.length" class="grid h-32 w-56 shrink-0 place-items-center border border-slate-200 bg-white p-5">
             <img :src="image.src" :alt="i < clientImages.length ? image.alt : ''" loading="lazy" class="max-h-full max-w-full object-contain" />
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- INSIGHTS -->
-    <section class="section">
-      <div class="container-x">
-        <div class="mb-14 flex flex-wrap items-end justify-between gap-4"><SectionHead class="!mb-0" eyebrow="Insights" title="Technical knowledge for better decisions" /><NuxtLink to="/insights" class="btn btn-outline">All Insights →</NuxtLink></div>
-        <div class="grid gap-6 md:grid-cols-3">
-          <NuxtLink v-for="(a, i) in insights.slice(0, 3)" :key="a.slug" :to="`/insights/${a.slug}`" v-reveal="i * 90" class="group flex flex-col overflow-hidden border border-slate-200 transition hover:-translate-y-1 hover:shadow-xl">
-            <div class="overflow-hidden">
-              <img :src="a.image" :alt="a.imageAlt" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105" />
-            </div>
-            <p class="px-6 pt-6 text-xs font-semibold uppercase tracking-widest text-brand-red">{{ a.cat }} <span class="ml-2 text-slate-500">{{ a.readingTime }}</span></p>
-            <h3 class="mt-4 px-6 font-display text-2xl font-semibold uppercase leading-tight transition group-hover:text-brand">{{ a.title }}</h3>
-            <p class="mt-3 flex-1 px-6 text-sm leading-6 text-slate-600">{{ a.excerpt }}</p>
-            <span class="mt-6 inline-block text-sm font-semibold text-brand">Read More →</span>
-          </NuxtLink>
         </div>
       </div>
     </section>

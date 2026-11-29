@@ -601,44 +601,44 @@ const _routes = [
   {
     name: "about",
     path: "/about",
-    component: () => import('./about-Cim4Txmg.mjs')
+    component: () => import('./about-Bo_p0JVr.mjs')
   },
   {
     name: "index",
     path: "/",
-    component: () => import('./index-InO0z16G.mjs')
+    component: () => import('./index-ndxQ7HOu.mjs')
   },
   {
     name: "contact",
     path: "/contact",
-    component: () => import('./contact-Df2jGa2H.mjs')
+    component: () => import('./contact-Bc6c8UqR.mjs')
   },
   {
     name: "privacy",
     path: "/privacy",
-    component: () => import('./privacy-BjQPW2kj.mjs')
+    component: () => import('./privacy-IIcgqKK-.mjs')
   },
   {
     name: "lp-quote",
     path: "/lp/quote",
     meta: __nuxt_page_meta$1 || {},
-    component: () => import('./quote-bwdggS0c.mjs')
+    component: () => import('./quote-CsGcpR0U.mjs')
   },
   {
     name: "partners",
     path: "/partners",
-    component: () => import('./partners-Duf8D3FD.mjs')
+    component: () => import('./partners-54c2fcIr.mjs')
   },
   {
     name: "lp-slug",
     path: "/lp/:slug()",
     meta: __nuxt_page_meta || {},
-    component: () => import('./_slug_-C3sE_-n5.mjs')
+    component: () => import('./_slug_-CjBHfAKW.mjs')
   },
   {
     name: "oem",
     path: "/oem",
-    component: () => import('./index-DjuhtqVU.mjs')
+    component: () => import('./index-vLinQH4F.mjs')
   },
   {
     name: "thank-you",
@@ -648,37 +648,37 @@ const _routes = [
   {
     name: "oem-slug",
     path: "/oem/:slug()",
-    component: () => import('./_slug_-DGjsLiTG.mjs')
+    component: () => import('./_slug_-DijnFp2H.mjs')
   },
   {
     name: "projects-all",
     path: "/projects/all",
-    component: () => import('./all-BmaEleuM.mjs')
+    component: () => import('./all-CVZ7KGhy.mjs')
   },
   {
     name: "insights",
     path: "/insights",
-    component: () => import('./index-C3uJ302e.mjs')
+    component: () => import('./index-Uf8Qbz9F.mjs')
   },
   {
     name: "projects",
     path: "/projects",
-    component: () => import('./index-CKXv4Bvb.mjs')
+    component: () => import('./index-CxGotFI6.mjs')
   },
   {
     name: "services",
     path: "/services",
-    component: () => import('./index-Wk8C0KMs.mjs')
+    component: () => import('./index-D7gOBkKl.mjs')
   },
   {
     name: "insights-slug",
     path: "/insights/:slug()",
-    component: () => import('./_slug_-CueBfPxD.mjs')
+    component: () => import('./_slug_-B5fX43xi.mjs')
   },
   {
     name: "services-slug",
     path: "/services/:slug()",
-    component: () => import('./_slug_-B8_0_Qy8.mjs')
+    component: () => import('./_slug_-C1_h-rBp.mjs')
   }
 ];
 const validate = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
@@ -1004,8 +1004,8 @@ const plugins = [
   reveal_snmQhZfipqSXKAciJSK6gyqNJnfbBUO5IgmKus35Q5c
 ];
 const layouts = {
-  default: defineAsyncComponent(() => import('./default-BpdUyxA0.mjs').then((m) => m.default || m)),
-  landing: defineAsyncComponent(() => import('./landing-DtB1Of0X.mjs').then((m) => m.default || m))
+  default: defineAsyncComponent(() => import('./default-u6U_aGUC.mjs').then((m) => m.default || m)),
+  landing: defineAsyncComponent(() => import('./landing-9DQSWN2K.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({
