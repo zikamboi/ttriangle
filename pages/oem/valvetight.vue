@@ -1,0 +1,266 @@
+<script setup lang="ts">
+useHead({
+  title: 'Valvetight DBB Saver in Nigeria | Safe Isolation | T Triangle',
+  meta: [{
+    name: 'description',
+    content: 'T Triangle Limited delivers the Valvetight DBB Saver in Nigeria: a monitored vacuum lock that allows safe work behind passing valves without a plant shutdown.'
+  }],
+  script: [{
+    type: 'application/ld+json',
+    children: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        ['What is the Valvetight DBB Saver?', 'It is a vacuum control unit made by Valvetight BV of the Netherlands. It creates and monitors a vacuum lock in the bleed volume of an isolation, so that leakage past a passing valve cannot reach the work side.'],
+        ['What is a passing valve?', 'A passing valve is a closed valve that still lets some process fluid leak through its seat. If the valve is being relied on as an isolation, that leakage makes downstream work unsafe.'],
+        ['Can I work behind a leaking valve without shutting down the plant?', 'In many cases, yes. With a DBB Saver holding and monitoring a vacuum lock in the bleed volume, downstream work can proceed without widening the isolation. Each case is engineered and risk assessed with the operator first.'],
+        ['Does it work on a single valve, or only on double block and bleed?', 'Both. It works between two block valves, and between the two seats of most single ball, plug and gate valves that have a body cavity bleed.'],
+        ['Does the DBB Saver repair the valve?', 'No. It is a temporary, monitored isolation, not a repair. Nothing is injected into the valve, so its condition is unchanged, and it can be repaired or replaced at a planned opportunity.'],
+        ['Which fluids can it be used on?', 'Gases such as natural gas and hydrogen, liquefied gases such as LNG, LPG and ammonia, and liquids such as crude oil, kerosene and naphtha, including multiphase media.'],
+        ['Is it certified for hazardous areas?', 'Yes. The DBB Saver is ATEX and IECEx certified and is used onshore, offshore and subsea.'],
+        ['Has the DBB Saver been used in Nigeria?', 'Yes. T Triangle used it at Nigeria LNG, Bonny Island, in 2026 to isolate the GTS24 slug catcher for 30 inch flange repairs, avoiding the plant shutdown that conventional isolation would have required.'],
+        ['Who provides Valvetight services in Nigeria?', 'T Triangle Limited is Valvetight\'s authorized service provider in Nigeria, with offices in Lagos and Port Harcourt.']
+      ].map(([question, answer]) => ({
+        '@type': 'Question',
+        name: question,
+        acceptedAnswer: { '@type': 'Answer', text: answer }
+      }))
+    })
+  }]
+})
+
+const gains = [
+  ['No shutdown for the job', 'The existing isolation is made tight, so the isolation boundary does not have to grow'],
+  ['Proof that the isolation is holding', 'The vacuum lock and the valve leak rate are measured continuously for as long as the isolation is in place'],
+  ['Early warning', 'Alarms sound at the valve and are sent to the work site and the control room if leakage exceeds the unit\'s capacity'],
+  ['Lower emissions', 'Avoiding a wider isolation avoids the depressurising and flaring that go with it, and any remaining emissions are recorded'],
+  ['Valves left untouched', 'Nothing is greased or injected, so valve condition and performance are not affected']
+]
+
+const process = [
+  ['Isolation review.', 'We study the P&ID, the valve types, the bleed points and the known or suspected leak rate with the operator.'],
+  ['Hook up design.', 'A hook up schematic sets where the unit connects, where the evacuated medium is vented, and how alarms reach the work site and control room.'],
+  ['Connect and pull the vacuum.', 'The unit is connected to the bleed point or points and the vacuum lock is established.'],
+  ['Prove and monitor.', 'The vacuum and the leak rate are measured continuously, with alarms on site and remote.'],
+  ['Do the work.', 'The downstream joint is opened, and the maintenance is completed behind a monitored isolation.'],
+  ['Reinstate.', 'T Triangle crews close the joint with controlled bolting and leak testing, the unit is disconnected, and the valves are returned to service.']
+]
+
+const capabilities = [
+  ['Line size', 'Any diameter; the manufacturer states no minimum or maximum'],
+  ['Pressure rating', 'Any pressure class'],
+  ['Valve arrangement', 'Double block and bleed pairs, and most single ball, plug and gate valves'],
+  ['Bleed points', 'Several at once, including mixed diameters and pressure classes'],
+  ['Gases', 'Natural gas, hydrogen, carbon monoxide and other wet or dry gases'],
+  ['Liquefied gases', 'LNG, LPG, ammonia and other cryogenic or pressurized liquefied gases'],
+  ['Liquids', 'Crude oil, kerosene, naphtha and multiphase media'],
+  ['Location', 'Onshore, offshore and subsea, with ATEX and IECEx certification'],
+  ['Availability', 'Standard units held in stock by Valvetight for fast response and emergency service']
+]
+
+const history = [
+  ['Deployments', 'More than 1,000'],
+  ['Accidents', 'Zero'],
+  ['Success rate on projects with a previously known leak rate', '100%']
+]
+
+const projects = [
+  ['Safe isolation of the GTS24 slug catcher', 'Nigeria LNG', 'DBB Saver vacuum lock isolation so that damaged 30 inch flanges could be repaired', 'The plant shutdown that conventional isolation would have required was avoided', '2026'],
+  ['Pig trap isolation design', 'Nigeria LNG', 'DBB Saver hook up schematic for the NLNG pig trap', 'Isolation method engineered and documented for the trap', '2026']
+]
+
+const applications = [
+  'Passing block valves ahead of maintenance on compressors, pumps, filters, meters and heat exchangers',
+  'Pig launchers and receivers isolated by a single valve',
+  'Riser and export line valves on platforms and FPSOs',
+  'Tie in points and expansion connections on live pipelines',
+  'LNG, LPG and gas plant isolations during turnarounds and unplanned repairs',
+  'Storage tanks and compressor stations',
+  'Confined space entry where the upstream isolation must be proven'
+]
+
+const faqs = [
+  ['What is the Valvetight DBB Saver?', 'It is a vacuum control unit made by Valvetight BV of the Netherlands. It creates and monitors a vacuum lock in the bleed volume of an isolation, so that leakage past a passing valve cannot reach the work side.'],
+  ['What is a passing valve?', 'A passing valve is a closed valve that still lets some process fluid leak through its seat. If the valve is being relied on as an isolation, that leakage makes downstream work unsafe.'],
+  ['Can I work behind a leaking valve without shutting down the plant?', 'In many cases, yes. With a DBB Saver holding and monitoring a vacuum lock in the bleed volume, downstream work can proceed without widening the isolation. Each case is engineered and risk assessed with the operator first.'],
+  ['Does it work on a single valve, or only on double block and bleed?', 'Both. It works between two block valves, and between the two seats of most single ball, plug and gate valves that have a body cavity bleed.'],
+  ['Does the DBB Saver repair the valve?', 'No. It is a temporary, monitored isolation, not a repair. Nothing is injected into the valve, so its condition is unchanged, and it can be repaired or replaced at a planned opportunity.'],
+  ['Which fluids can it be used on?', 'Gases such as natural gas and hydrogen, liquefied gases such as LNG, LPG and ammonia, and liquids such as crude oil, kerosene and naphtha, including multiphase media.'],
+  ['Is it certified for hazardous areas?', 'Yes. The DBB Saver is ATEX and IECEx certified and is used onshore, offshore and subsea.'],
+  ['Has the DBB Saver been used in Nigeria?', 'Yes. T Triangle used it at Nigeria LNG, Bonny Island, in 2026 to isolate the GTS24 slug catcher for 30 inch flange repairs, avoiding the plant shutdown that conventional isolation would have required.'],
+  ['Who provides Valvetight services in Nigeria?', 'T Triangle Limited is Valvetight\'s authorized service provider in Nigeria, with offices in Lagos and Port Harcourt.']
+]
+</script>
+
+<template>
+  <main>
+    <nav aria-label="Breadcrumb" class="bg-brand-dark px-5 pt-32 text-xs font-semibold uppercase tracking-[.16em] text-white/55 sm:px-8">
+      <div class="container-x border-b border-white/10 pb-5">
+        <NuxtLink to="/oem" class="transition hover:text-white">Specialised OEM Services</NuxtLink>
+        <span class="mx-3 text-brand-red">&gt;</span>
+        <span class="text-white">Valvetight BV</span>
+      </div>
+    </nav>
+
+    <section class="relative min-h-[620px] overflow-hidden bg-brand-dark text-white">
+      <HeroArt />
+      <div class="absolute inset-0 opacity-20" style="background-image:linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:72px 72px"></div>
+      <div class="container-x relative grid min-h-[620px] items-center gap-10 pb-16 pt-12 lg:grid-cols-[1.3fr_.7fr]">
+        <div>
+          <h1 class="max-w-5xl text-5xl leading-[.92] !text-white sm:text-7xl lg:text-[5.75rem]">
+            Valvetight DBB Saver in Nigeria: safe work behind passing valves, without a shutdown
+          </h1>
+          <p class="mt-8 max-w-3xl text-lg leading-8 text-white/75">
+            When an isolation valve passes, the job behind it usually waits for a shutdown. T Triangle Limited deploys the Valvetight DBB Saver, a monitored vacuum lock that stops leakage reaching the work side, so maintenance goes ahead while the plant keeps running.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Valvetight" class="btn btn-red">Enquire About Valvetight</NuxtLink>
+            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Isolation%20review" class="btn btn-ghost">Request an Isolation Review</NuxtLink>
+          </div>
+        </div>
+        <div v-reveal="150" class="relative hidden min-h-[430px] border border-white/15 lg:block">
+          <div class="absolute left-8 right-8 top-[47%] h-16 border-y-4 border-brand-red bg-white/10"></div>
+          <div class="absolute left-1/2 top-[47%] h-32 w-32 -translate-x-1/2 -translate-y-1/2 border-8 border-brand-red bg-brand-dark">
+            <span class="absolute inset-0 grid place-items-center font-display text-2xl font-bold text-white">VAC</span>
+          </div>
+          <div class="absolute bottom-7 left-1/2 w-[280px] -translate-x-1/2 text-center text-xs font-bold uppercase tracking-[.18em] text-white/55">Monitored vacuum lock</div>
+          <div class="absolute right-5 top-5 border border-white/20 px-4 py-3 text-right">
+            <span class="block font-display text-4xl font-bold text-brand-red">LIVE</span>
+            <span class="block text-xs uppercase tracking-wider text-white/55">Isolation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-x grid gap-12 lg:grid-cols-[.72fr_1.28fr]">
+        <div>
+          <p class="eyebrow">Passing valve isolation</p>
+          <h2 v-reveal class="text-4xl text-brand sm:text-5xl">The problem: the valve you are relying on is leaking</h2>
+        </div>
+        <div v-reveal="100" class="text-lg leading-8 text-slate-700">
+          <p>Equipment is isolated with valves, and the work takes place directly behind them or behind a blind flange fitted there. Either way, the isolation valves must not leak. Often they do, and the operator is left with poor choices:</p>
+          <ul class="mt-6 space-y-3 border-t border-slate-200">
+            <li v-for="item in ['Widen the isolation boundary and shut down the plant, platform or pipeline','Defer the maintenance to the next turnaround','Inject sealant and accept the risk of a sudden blow through','Rely on personal protective equipment, the last line of defence']" :key="item" class="border-b border-slate-200 py-4 pl-7 text-base"><span class="mr-4 text-brand-red">▲</span>{{ item }}</li>
+          </ul>
+          <p class="mt-6">Each option costs production, raises risk, or both.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-brand-mist py-20 sm:py-24">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-5xl">The answer: a vacuum lock in the bleed volume</h2>
+        <div v-reveal="80" class="mt-6 max-w-5xl space-y-5 text-lg leading-8 text-slate-700">
+          <p>The DBB Saver creates, maintains, controls and monitors a vacuum in the bleed volume between two sealing surfaces. That volume can be the space between two block valves in a classic double block and bleed arrangement, or the cavity between the two seats of a single ball, plug or gate valve.</p>
+          <p>While the vacuum lock is held, any leakage past the upstream seal is drawn away and cannot pass to the work side. The evacuated medium is vented safely to a flare system, through the unit's vent stack onshore, or by hose overboard offshore. Safe work downstream becomes possible without enlarging the isolation.</p>
+        </div>
+        <div class="mt-12 border-t border-slate-300">
+          <div class="grid grid-cols-[.7fr_1.3fr] border-b border-slate-300 py-3 text-xs font-bold uppercase tracking-[.16em] text-brand-red"><span>What the operator gains</span><span>How</span></div>
+          <article v-for="(gain, i) in gains" :key="gain[0]" v-reveal="i * 45" class="grid gap-3 border-b border-slate-300 py-6 md:grid-cols-[.7fr_1.3fr]">
+            <h3 class="text-lg text-brand">{{ gain[0] }}</h3><p class="text-sm leading-6 text-slate-600">{{ gain[1] }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-6xl">How a DBB Saver isolation is carried out</h2>
+        <div class="mt-12 grid gap-px bg-slate-300 md:grid-cols-2 lg:grid-cols-3">
+          <article v-for="(step, i) in process" :key="step[0]" v-reveal="i * 55" class="min-h-64 bg-white p-7 sm:p-8">
+            <span class="font-display text-6xl font-bold text-brand/15">0{{ i + 1 }}</span>
+            <h3 class="mt-6 text-xl text-brand">{{ step[0] }}</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">{{ step[1] }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-hidden bg-brand-dark py-20 text-white sm:py-24">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl !text-white sm:text-6xl">One unit for any isolation case</h2>
+        <p v-reveal="80" class="mt-6 max-w-4xl text-lg leading-8 text-white/70">The same standard unit is used across an asset. These are the manufacturer's published capabilities.</p>
+        <div class="mt-12 grid border-l border-t border-white/15 md:grid-cols-2 lg:grid-cols-3">
+          <article v-for="(item, i) in capabilities" :key="item[0]" v-reveal="i * 40" class="min-h-44 border-b border-r border-white/15 p-7">
+            <h3 class="text-base !text-brand-red">{{ item[0] }}</h3><p class="mt-4 text-sm leading-6 text-white/65">{{ item[1] }}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-x grid gap-12 lg:grid-cols-[.72fr_1.28fr]">
+        <h2 v-reveal class="text-4xl text-brand sm:text-5xl">What the DBB Saver does not do</h2>
+        <p v-reveal="100" class="text-lg leading-8 text-slate-700">We say this plainly, because safe isolation depends on it. The DBB Saver makes it safe to work behind a passing valve; it does not repair the valve. The isolation is temporary and lasts only while the unit is connected and the valves are locked closed. Every unit has a capacity, and the alarm exists to warn if leakage exceeds it. Each application is engineered and risk assessed with the operator's technical authority before work starts.</p>
+      </div>
+    </section>
+
+    <section class="bg-brand-mist py-20 sm:py-24">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-5xl">A record built on more than 1,000 deployments</h2>
+        <p v-reveal="80" class="mt-6 max-w-4xl text-lg leading-8 text-slate-700">Valvetight was founded in the Netherlands in 2014 by Jeroen Pronk, a former oil and gas asset manager, and began commercial operations in 2016. It has offices in Weerselo, the Netherlands, and Abu Dhabi, UAE.</p>
+        <div class="mt-10 grid gap-px bg-slate-300 md:grid-cols-3">
+          <article v-for="(item, i) in history" :key="item[0]" v-reveal="i * 70" class="bg-white p-7 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[.16em] text-brand-red">{{ item[0] }}</p><p class="mt-4 font-display text-4xl font-bold text-brand">{{ item[1] }}</p>
+          </article>
+        </div>
+        <p v-reveal class="mt-8 max-w-5xl text-base leading-7 text-slate-700">Published Valvetight references include a platform isolation for a turnaround on Shell UK's Leman Alpha, single valve pig trap isolation for Saudi Aramco, safe work behind a 36 inch riser valve for Neptune Energy, and a severely passing 56 inch single ball valve on the Gascade OPAL pipeline. Valvetight states that Shell has approved the method for use on its assets worldwide.</p>
+      </div>
+    </section>
+
+    <section class="bg-brand py-20 text-white sm:py-24">
+      <div class="container-x grid gap-10 lg:grid-cols-[.72fr_1.28fr]">
+        <h2 v-reveal class="text-4xl !text-white sm:text-5xl">Valvetight technology, delivered by T Triangle</h2>
+        <p v-reveal="100" class="text-lg leading-8 text-white/80 lg:border-l lg:border-white/20 lg:pl-10">T Triangle Limited is Valvetight's authorized service provider in Nigeria. Valvetight supplies the DBB Saver unit, the operating procedure and specialist support. T Triangle supplies the isolation review, the hook up design, the trained Nigerian crew, the bolting and leak testing that close the job, and the local content compliance, under one contract and one point of contact.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-6xl">Proven at Nigeria LNG, Bonny Island</h2>
+        <NuxtLink to="/projects" class="mt-12 block overflow-hidden border border-slate-300">
+          <div class="hidden grid-cols-[1.05fr_.48fr_1.25fr_1fr_.28fr] border-b border-slate-300 bg-brand-dark px-6 py-4 text-xs font-bold uppercase tracking-wider text-white md:grid">
+            <span>Project</span><span>Client</span><span>What we delivered</span><span>Result</span><span>Period</span>
+          </div>
+          <article v-for="(project, i) in projects" :key="project[0]" v-reveal="i * 60" class="grid gap-3 border-b border-slate-200 px-5 py-6 last:border-b-0 hover:bg-brand-mist md:grid-cols-[1.05fr_.48fr_1.25fr_1fr_.28fr] md:items-start md:px-6">
+            <h3 class="text-base text-brand">{{ project[0] }}</h3><p class="text-sm font-semibold">{{ project[1] }}</p><p class="text-sm leading-6 text-slate-600">{{ project[2] }}</p><p class="text-sm leading-6 text-slate-600">{{ project[3] }}</p><p class="text-xs font-bold uppercase tracking-wider text-brand-red">{{ project[4] }}</p>
+          </article>
+        </NuxtLink>
+      </div>
+    </section>
+
+    <section class="bg-brand-mist py-20 sm:py-24">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-5xl">Where the DBB Saver is used</h2>
+        <div class="mt-10 grid gap-3 md:grid-cols-2">
+          <p v-for="application in applications" :key="application" v-reveal class="border border-brand/15 bg-white px-5 py-5 pl-10 text-sm font-semibold text-brand-dark"><span class="mr-4 text-brand-red">▲</span>{{ application }}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-5xl">Related T Triangle services</h2>
+        <p v-reveal="80" class="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
+          The DBB Saver is one part of our <NuxtLink to="/services/safe-isolation-solutions" class="font-semibold text-brand-red">safe isolation toolbox</NuxtLink>. Where no valve exists to isolate behind, we work with specialist line and flange isolation technologies, and our own crews complete the
+          <NuxtLink to="/services/flange-management-services" class="font-semibold text-brand-red">flange management</NuxtLink>,
+          <NuxtLink to="/services/bolting-torquing-solutions" class="font-semibold text-brand-red">controlled bolting</NuxtLink> and
+          <NuxtLink to="/services/pressure-test-solutions" class="font-semibold text-brand-red">pressure testing</NuxtLink> on every opened joint.
+        </p>
+      </div>
+    </section>
+
+    <section class="section bg-brand-mist">
+      <div class="container-x">
+        <h2 v-reveal class="text-4xl text-brand sm:text-5xl">Frequently asked questions</h2>
+        <div class="mt-10 border-t border-slate-300">
+          <details v-for="(faq, i) in faqs" :key="faq[0]" v-reveal="i * 35" class="group border-b border-slate-300">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-lg font-semibold text-brand-dark marker:hidden">{{ faq[0] }}<span class="font-display text-3xl text-brand-red transition group-open:rotate-45">+</span></summary>
+            <p class="max-w-4xl pb-7 pr-10 leading-7 text-slate-600">{{ faq[1] }}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+</template>

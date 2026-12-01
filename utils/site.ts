@@ -490,11 +490,11 @@ export const partners = [
     detail: 'MODEC is known for floating production systems used in offshore energy projects. Project requirements, vessel configuration, production duty and operating conditions all shape the right discussion. T Triangle can help clients connect their project context with the appropriate technical conversation.'
   },
   {
-    name: 'VALVETIGHTS',
-    slug: 'valvetights',
+    name: 'Valvetight',
+    slug: 'valvetight',
     image: '/images/oems3.webp',
-    short: 'Valve-focused technology and support for industrial operations.',
-    detail: 'Valve enquiries start with the valve type, process conditions, observed issue and maintenance objective. T Triangle helps clarify this information and coordinate a discussion on applicable VALVETIGHTS options.'
+    short: 'Monitored vacuum isolation for safe work behind passing valves.',
+    detail: 'Valvetight DBB Saver technology creates, maintains, controls and monitors a vacuum in the bleed volume behind passing valves. T Triangle delivers the isolation review, hook up design, trained crew and completed bolting work in Nigeria.'
   },
   {
     name: 'ALCATRAZ',
