@@ -461,22 +461,22 @@ const partners = [
     detail: "Valve enquiries start with the valve type, process conditions, observed issue and maintenance objective. T Triangle helps clarify this information and coordinate a discussion on applicable VALVETIGHTS options."
   },
   {
-    name: "LINERIDER",
-    slug: "linerider",
-    image: "/images/oems4.webp",
+    name: "ALCATRAZ",
+    slug: "alcatraz",
+    image: "/images/oems19.webp",
     short: "Specialist pipeline technology for line and asset requirements.",
     detail: "Pipeline needs vary by line size, construction, operating conditions, access and the requested outcome. We work with clients to capture those details and explore relevant LINERIDER solutions with the appropriate technical context."
   },
   {
-    name: "ALKITRONICS",
-    slug: "alkitronics",
+    name: "lineriders",
+    slug: "linerider",
     image: "/images/oems5.webp",
     short: "Precision bolting and torque technology for industrial joints.",
     detail: "Bolting applications depend on fastener and joint details, target torque or tension, access and worksite constraints. T Triangle can help gather this information and coordinate a discussion about relevant ALKITRONICS equipment."
   },
   {
-    name: "ALCATRAZ",
-    slug: "alcatraz",
+    name: "ALKITRONIC",
+    slug: "alkitroniz",
     image: "/images/oems6.webp",
     short: "Specialist industrial technology for application-specific challenges.",
     detail: "A successful technology choice starts with the operational problem, site conditions and the outcome required. T Triangle helps clarify the scope and coordinate a conversation about applicable ALCATRAZ products or support with the relevant supplier."
