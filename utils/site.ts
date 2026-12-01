@@ -483,11 +483,11 @@ export const partners = [
     detail: 'For lifting enquiries, the equipment choice depends on the load, lift height, duty cycle, site conditions and applicable safety requirements. T Triangle can help frame these details and coordinate a discussion about relevant OVOLIFTS options.'
   },
   {
-    name: 'MODEC',
+    name: 'Modec',
     slug: 'modec',
     image: '/images/oems2.webp',
-    short: 'Offshore floating production technology for energy projects.',
-    detail: 'MODEC is known for floating production systems used in offshore energy projects. Project requirements, vessel configuration, production duty and operating conditions all shape the right discussion. T Triangle can help clients connect their project context with the appropriate technical conversation.'
+    short: 'Portable valve actuators for safer, faster valve operation.',
+    detail: 'Modec is a French manufacturer of portable valve actuators and pneumatic motors. T Triangle Limited supplies and supports the range in Nigeria with the correct adaptors, torque settings, demonstrations and field support.'
   },
   {
     name: 'Valvetight',

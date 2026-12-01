@@ -447,25 +447,25 @@ const partners = [
     detail: "For lifting enquiries, the equipment choice depends on the load, lift height, duty cycle, site conditions and applicable safety requirements. T Triangle can help frame these details and coordinate a discussion about relevant OVOLIFTS options."
   },
   {
-    name: "MODEC",
+    name: "Modec",
     slug: "modec",
     image: "/images/oems2.webp",
-    short: "Offshore floating production technology for energy projects.",
-    detail: "MODEC is known for floating production systems used in offshore energy projects. Project requirements, vessel configuration, production duty and operating conditions all shape the right discussion. T Triangle can help clients connect their project context with the appropriate technical conversation."
+    short: "Portable valve actuators for safer, faster valve operation.",
+    detail: "Modec is a French manufacturer of portable valve actuators and pneumatic motors. T Triangle Limited supplies and supports the range in Nigeria with the correct adaptors, torque settings, demonstrations and field support."
   },
   {
-    name: "VALVETIGHTS",
-    slug: "valvetights",
+    name: "Valvetight",
+    slug: "valvetight",
     image: "/images/oems3.webp",
-    short: "Valve-focused technology and support for industrial operations.",
-    detail: "Valve enquiries start with the valve type, process conditions, observed issue and maintenance objective. T Triangle helps clarify this information and coordinate a discussion on applicable VALVETIGHTS options."
+    short: "Monitored vacuum isolation for safe work behind passing valves.",
+    detail: "Valvetight DBB Saver technology creates, maintains, controls and monitors a vacuum in the bleed volume behind passing valves. T Triangle delivers the isolation review, hook up design, trained crew and completed bolting work in Nigeria."
   },
   {
-    name: "ALCATRAZ",
+    name: "Alcatraz Interlocks",
     slug: "alcatraz",
     image: "/images/oems19.webp",
-    short: "Specialist pipeline technology for line and asset requirements.",
-    detail: "Pipeline needs vary by line size, construction, operating conditions, access and the requested outcome. We work with clients to capture those details and explore relevant LINERIDER solutions with the appropriate technical context."
+    short: "Mechanical, electro-mechanical and digital valve sequence control.",
+    detail: "Alcatraz Interlocks turn safety-critical valve procedures into keyed sequences that cannot be operated out of order. T Triangle supplies, surveys, installs and supports these systems across Nigeria and Namibia."
   },
   {
     name: "lineriders",
