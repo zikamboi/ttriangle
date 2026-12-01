@@ -497,11 +497,11 @@ export const partners = [
     detail: 'Valvetight DBB Saver technology creates, maintains, controls and monitors a vacuum in the bleed volume behind passing valves. T Triangle delivers the isolation review, hook up design, trained crew and completed bolting work in Nigeria.'
   },
   {
-    name: 'ALCATRAZ',
+    name: 'Alcatraz Interlocks',
     slug: 'alcatraz',
     image: '/images/oems19.webp',
-    short: 'Specialist pipeline technology for line and asset requirements.',
-    detail: 'Pipeline needs vary by line size, construction, operating conditions, access and the requested outcome. We work with clients to capture those details and explore relevant LINERIDER solutions with the appropriate technical context.'
+    short: 'Mechanical, electro-mechanical and digital valve sequence control.',
+    detail: 'Alcatraz Interlocks turn safety-critical valve procedures into keyed sequences that cannot be operated out of order. T Triangle supplies, surveys, installs and supports these systems across Nigeria and Namibia.'
   },
   {
     name: 'lineriders',
