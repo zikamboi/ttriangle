@@ -109,10 +109,6 @@ const faqs = [
           
           <h1 class="max-w-5xl text-5xl leading-[.92] !text-white sm:text-7xl lg:text-[5.75rem]">Modec portable valve actuators in Nigeria: safer, faster operation of manual valves</h1>
           <p class="mt-8 max-w-3xl text-lg leading-8 text-white/75">A large manual valve can take hundreds of handwheels turns to open or close. T Triangle Limited supplies and supports Modec portable valve actuators, which let one operator drive the handwheel with a powered, torque-controlled tool.</p>
-          <div class="mt-9 flex flex-wrap gap-4">
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Modec" class="btn btn-red">Enquire About Modec</NuxtLink>
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Modec%20demonstration" class="btn btn-ghost">Request a Demonstration</NuxtLink>
-          </div>
         </div>
         <div v-reveal="150" class="relative hidden min-h-[430px] border border-white/15 lg:block">
           <div class="absolute left-8 right-8 top-[48%] h-3 bg-brand-red"></div>

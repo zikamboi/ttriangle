@@ -121,10 +121,6 @@ const faqs = [
         <div>
           <h1 class="max-w-5xl text-5xl leading-[.92] !text-white sm:text-7xl lg:text-[5.75rem]">Alcatraz valve interlocks in Nigeria: the right valve, in the right order, every time</h1>
           <p class="mt-8 max-w-3xl text-lg leading-8 text-white/75">Written procedures rely on people getting every step right, on every shift. T Triangle Limited supplies, installs and supports Alcatraz Interlocks, which turn a safety critical valve procedure into a mechanical sequence that cannot be done out of order.</p>
-          <div class="mt-9 flex flex-wrap gap-4">
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Alcatraz%20Interlocks" class="btn btn-red">Enquire About Alcatraz</NuxtLink>
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Interlock%20survey" class="btn btn-ghost">Request an Interlock Survey</NuxtLink>
-          </div>
         </div>
         <div v-reveal="150" class="relative hidden min-h-[430px] border border-white/15 lg:block">
           <div class="absolute left-8 right-8 top-[47%] h-16 border-y-4 border-brand-red bg-white/10"></div>

@@ -113,10 +113,6 @@ const faqs = [
           <p class="mt-8 max-w-3xl text-lg leading-8 text-white/75">
             T Triangle Limited brings Ovolifts engineered touchpoint access to Nigeria and Africa. We lift live pipelines safely off their supports so that hidden corrosion can be inspected and repaired while the line stays in service.
           </p>
-          <div class="mt-9 flex flex-wrap gap-4">
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=OVOLIFTS" class="btn btn-red">Enquire About Ovolifts</NuxtLink>
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Touchpoint%20survey" class="btn btn-ghost">Request a Touchpoint Survey</NuxtLink>
-          </div>
         </div>
         <div v-reveal="150" class="relative hidden min-h-[420px] border border-white/15 lg:block">
           <div class="absolute left-0 right-0 top-[45%] h-20 border-y-4 border-brand-red bg-white/10"></div>

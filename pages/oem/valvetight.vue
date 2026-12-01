@@ -113,10 +113,6 @@ const faqs = [
           <p class="mt-8 max-w-3xl text-lg leading-8 text-white/75">
             When an isolation valve passes, the job behind it usually waits for a shutdown. T Triangle Limited deploys the Valvetight DBB Saver, a monitored vacuum lock that stops leakage reaching the work side, so maintenance goes ahead while the plant keeps running.
           </p>
-          <div class="mt-9 flex flex-wrap gap-4">
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Valvetight" class="btn btn-red">Enquire About Valvetight</NuxtLink>
-            <NuxtLink to="/contact?service=specialised-oem&amp;technology=Isolation%20review" class="btn btn-ghost">Request an Isolation Review</NuxtLink>
-          </div>
         </div>
         <div v-reveal="150" class="relative hidden min-h-[430px] border border-white/15 lg:block">
           <div class="absolute left-8 right-8 top-[47%] h-16 border-y-4 border-brand-red bg-white/10"></div>
