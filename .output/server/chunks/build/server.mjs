@@ -658,7 +658,7 @@ const _routes = [
   {
     name: "oem-izomax",
     path: "/oem/izomax",
-    component: () => import('./izomax-U8mSl_Q6.mjs')
+    component: () => import('./izomax-ByjHTJCa.mjs')
   },
   {
     name: "oem-alcatraz",

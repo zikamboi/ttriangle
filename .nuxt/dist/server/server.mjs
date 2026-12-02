@@ -649,7 +649,7 @@ const _routes = [
   {
     name: "oem-izomax",
     path: "/oem/izomax",
-    component: () => import("./_nuxt/izomax-U8mSl_Q6.js")
+    component: () => import("./_nuxt/izomax-ByjHTJCa.js")
   },
   {
     name: "oem-alcatraz",
