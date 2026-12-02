@@ -114,16 +114,10 @@ const faqs = [
             When an isolation valve passes, the job behind it usually waits for a shutdown. T Triangle Limited deploys the Valvetight DBB Saver, a monitored vacuum lock that stops leakage reaching the work side, so maintenance goes ahead while the plant keeps running.
           </p>
         </div>
-        <div v-reveal="150" class="relative hidden min-h-[430px] border border-white/15 lg:block">
-          <div class="absolute left-8 right-8 top-[47%] h-16 border-y-4 border-brand-red bg-white/10"></div>
-          <div class="absolute left-1/2 top-[47%] h-32 w-32 -translate-x-1/2 -translate-y-1/2 border-8 border-brand-red bg-brand-dark">
-            <span class="absolute inset-0 grid place-items-center font-display text-2xl font-bold text-white">VAC</span>
-          </div>
-          <div class="absolute bottom-7 left-1/2 w-[280px] -translate-x-1/2 text-center text-xs font-bold uppercase tracking-[.18em] text-white/55">Monitored vacuum lock</div>
-          <div class="absolute right-5 top-5 border border-white/20 px-4 py-3 text-right">
-            <span class="block font-display text-4xl font-bold text-brand-red">LIVE</span>
-            <span class="block text-xs uppercase tracking-wider text-white/55">Isolation</span>
-          </div>
+        <div v-reveal="150" class="relative hidden min-h-[430px] overflow-hidden border border-white/15 lg:block">
+          <img src="/images/service-photos/valves7.webp" alt="Valvetight DBB Saver unit deployed in an operating plant" class="absolute inset-0 h-full w-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent"></div>
+          <div class="absolute bottom-7 left-7 border-l-2 border-brand-red pl-4 text-xs font-bold uppercase tracking-[.18em] text-white/80">Monitored vacuum lock</div>
         </div>
       </div>
     </section>
@@ -147,9 +141,14 @@ const faqs = [
     <section class="bg-brand-mist py-20 sm:py-24">
       <div class="container-x">
         <h2 v-reveal class="text-4xl text-brand sm:text-5xl">The answer: a vacuum lock in the bleed volume</h2>
-        <div v-reveal="80" class="mt-6 max-w-5xl space-y-5 text-lg leading-8 text-slate-700">
-          <p>The DBB Saver creates, maintains, controls and monitors a vacuum in the bleed volume between two sealing surfaces. That volume can be the space between two block valves in a classic double block and bleed arrangement, or the cavity between the two seats of a single ball, plug or gate valve.</p>
-          <p>While the vacuum lock is held, any leakage past the upstream seal is drawn away and cannot pass to the work side. The evacuated medium is vented safely to a flare system, through the unit's vent stack onshore, or by hose overboard offshore. Safe work downstream becomes possible without enlarging the isolation.</p>
+        <div class="mt-8 grid items-center gap-8 lg:grid-cols-[1fr_.72fr]">
+          <div v-reveal="80" class="space-y-5 text-lg leading-8 text-slate-700">
+            <p>The DBB Saver creates, maintains, controls and monitors a vacuum in the bleed volume between two sealing surfaces. That volume can be the space between two block valves in a classic double block and bleed arrangement, or the cavity between the two seats of a single ball, plug or gate valve.</p>
+            <p>While the vacuum lock is held, any leakage past the upstream seal is drawn away and cannot pass to the work side. The evacuated medium is vented safely to a flare system, through the unit's vent stack onshore, or by hose overboard offshore. Safe work downstream becomes possible without enlarging the isolation.</p>
+          </div>
+          <figure v-reveal="120" class="overflow-hidden border border-slate-300 bg-white p-3">
+            <img src="/images/service-photos/valves8.webp" alt="Vacuum isolation equipment connected to a live process valve installation" loading="lazy" class="h-[330px] w-full object-cover" />
+          </figure>
         </div>
         <div class="mt-12 border-t border-slate-300">
           <div class="grid grid-cols-[.7fr_1.3fr] border-b border-slate-300 py-3 text-xs font-bold uppercase tracking-[.16em] text-brand-red"><span>What the operator gains</span><span>How</span></div>
@@ -195,7 +194,12 @@ const faqs = [
     <section class="bg-brand-mist py-20 sm:py-24">
       <div class="container-x">
         <h2 v-reveal class="text-4xl text-brand sm:text-5xl">A record built on more than 1,000 deployments</h2>
-        <p v-reveal="80" class="mt-6 max-w-4xl text-lg leading-8 text-slate-700">Valvetight was founded in the Netherlands in 2014 by Jeroen Pronk, a former oil and gas asset manager, and began commercial operations in 2016. It has offices in Weerselo, the Netherlands, and Abu Dhabi, UAE.</p>
+        <div class="mt-8 grid items-center gap-8 lg:grid-cols-[.72fr_1.28fr]">
+          <figure v-reveal="80" class="overflow-hidden border border-slate-300 bg-white p-3">
+            <img src="/images/service-photos/valves6.webp" alt="Valvetight field deployment team working around a pressure process installation" loading="lazy" class="h-[330px] w-full object-cover" />
+          </figure>
+          <p v-reveal="120" class="text-lg leading-8 text-slate-700">Valvetight was founded in the Netherlands in 2014 by Jeroen Pronk, a former oil and gas asset manager, and began commercial operations in 2016. It has offices in Weerselo, the Netherlands, and Abu Dhabi, UAE.</p>
+        </div>
         <div class="mt-10 grid gap-px bg-slate-300 md:grid-cols-3">
           <article v-for="(item, i) in history" :key="item[0]" v-reveal="i * 70" class="bg-white p-7 sm:p-8">
             <p class="text-xs font-bold uppercase tracking-[.16em] text-brand-red">{{ item[0] }}</p><p class="mt-4 font-display text-4xl font-bold text-brand">{{ item[1] }}</p>

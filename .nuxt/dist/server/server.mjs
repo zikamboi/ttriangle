@@ -618,7 +618,7 @@ const _routes = [
   {
     name: "oem-dkme",
     path: "/oem/dkme",
-    component: () => import("./_nuxt/dkme-CIHNC-0s.js")
+    component: () => import("./_nuxt/dkme-BOuIQAtn.js")
   },
   {
     name: "partners",
@@ -679,7 +679,7 @@ const _routes = [
   {
     name: "oem-valvetight",
     path: "/oem/valvetight",
-    component: () => import("./_nuxt/valvetight-CwDzMZ0I.js")
+    component: () => import("./_nuxt/valvetight-DPweFExJ.js")
   },
   {
     name: "projects",
