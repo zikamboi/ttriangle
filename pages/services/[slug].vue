@@ -62,6 +62,9 @@ const related = services.filter(x => x.slug !== s.slug).slice(0, 3)
                 <p class="mt-2 text-sm text-slate-600">{{ technology.text }}</p>
               </div>
             </div>
+            <NuxtLink v-if="s.slug === 'safe-isolation-solutions'" to="/oem/izomax" class="mt-6 inline-flex font-semibold text-brand-red">
+              Explore Izomax AOGV positive isolation
+            </NuxtLink>
           </div>
           <div v-if="s.testRequirements" v-reveal class="mt-10">
             <h3 class="text-2xl">When is pressure testing required?</h3>

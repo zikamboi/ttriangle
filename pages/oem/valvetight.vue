@@ -239,7 +239,7 @@ const faqs = [
       <div class="container-x">
         <h2 v-reveal class="text-4xl text-brand sm:text-5xl">Related T Triangle services</h2>
         <p v-reveal="80" class="mt-6 max-w-5xl text-lg leading-8 text-slate-700">
-          The DBB Saver is one part of our <NuxtLink to="/services/safe-isolation-solutions" class="font-semibold text-brand-red">safe isolation toolbox</NuxtLink>. Where no valve exists to isolate behind, we work with specialist line and flange isolation technologies, and our own crews complete the
+          The DBB Saver is one part of our <NuxtLink to="/services/safe-isolation-solutions" class="font-semibold text-brand-red">safe isolation toolbox</NuxtLink>. Where a passing valve cannot isolate reliably and there is a suitable flange upstream, we can also assess <NuxtLink to="/oem/izomax" class="font-semibold text-brand-red">Izomax AOGV positive isolation</NuxtLink>. Where no valve exists to isolate behind, we work with specialist line and flange isolation technologies, and our own crews complete the
           <NuxtLink to="/services/flange-management-services" class="font-semibold text-brand-red">flange management</NuxtLink>,
           <NuxtLink to="/services/bolting-torquing-solutions" class="font-semibold text-brand-red">controlled bolting</NuxtLink> and
           <NuxtLink to="/services/pressure-test-solutions" class="font-semibold text-brand-red">pressure testing</NuxtLink> on every opened joint.

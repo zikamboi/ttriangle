@@ -597,44 +597,44 @@ const _routes = [
   {
     name: "index",
     path: "/",
-    component: () => import("./_nuxt/index-BvBDK8kz.js")
+    component: () => import("./_nuxt/index-C9K7YqrO.js")
   },
   {
     name: "contact",
     path: "/contact",
-    component: () => import("./_nuxt/contact-Dk6C6v6d.js")
+    component: () => import("./_nuxt/contact-DxTXZKTU.js")
   },
   {
     name: "privacy",
     path: "/privacy",
-    component: () => import("./_nuxt/privacy-ByvB5-x6.js")
+    component: () => import("./_nuxt/privacy-CFTQcDrS.js")
   },
   {
     name: "lp-quote",
     path: "/lp/quote",
     meta: __nuxt_page_meta$1 || {},
-    component: () => import("./_nuxt/quote-D6g5aMhd.js")
+    component: () => import("./_nuxt/quote-CPwAs_2K.js")
   },
   {
     name: "partners",
     path: "/partners",
-    component: () => import("./_nuxt/partners-D_7Z6boE.js")
+    component: () => import("./_nuxt/partners-CbHvlsXU.js")
   },
   {
     name: "lp-slug",
     path: "/lp/:slug()",
     meta: __nuxt_page_meta || {},
-    component: () => import("./_nuxt/_slug_-DNFQtDYi.js")
+    component: () => import("./_nuxt/_slug_-DzSoNB1d.js")
   },
   {
     name: "oem",
     path: "/oem",
-    component: () => import("./_nuxt/index-DUw6AJTK.js")
+    component: () => import("./_nuxt/index-DYHL-9wb.js")
   },
   {
     name: "oem-modec",
     path: "/oem/modec",
-    component: () => import("./_nuxt/modec-Myc0hKnN.js")
+    component: () => import("./_nuxt/modec-DcqDwMj4.js")
   },
   {
     name: "thank-you",
@@ -644,47 +644,52 @@ const _routes = [
   {
     name: "oem-slug",
     path: "/oem/:slug()",
-    component: () => import("./_nuxt/_slug_-DX8krdCX.js")
+    component: () => import("./_nuxt/_slug_-D-qA6ypt.js")
+  },
+  {
+    name: "oem-izomax",
+    path: "/oem/izomax",
+    component: () => import("./_nuxt/izomax-U8mSl_Q6.js")
   },
   {
     name: "oem-alcatraz",
     path: "/oem/alcatraz",
-    component: () => import("./_nuxt/alcatraz-T-YdfLNZ.js")
+    component: () => import("./_nuxt/alcatraz-Cb1stkzU.js")
   },
   {
     name: "oem-ovolifts",
     path: "/oem/ovolifts",
-    component: () => import("./_nuxt/ovolifts-19NV8r2S.js")
+    component: () => import("./_nuxt/ovolifts-CdRc4kot.js")
   },
   {
     name: "projects-all",
     path: "/projects/all",
-    component: () => import("./_nuxt/all-DwNCKDe3.js")
+    component: () => import("./_nuxt/all-DMGIsISM.js")
   },
   {
     name: "insights",
     path: "/insights",
-    component: () => import("./_nuxt/index-_3Cjq7xS.js")
+    component: () => import("./_nuxt/index-C91nqzvt.js")
   },
   {
     name: "oem-valvetight",
     path: "/oem/valvetight",
-    component: () => import("./_nuxt/valvetight-CKb9zatq.js")
+    component: () => import("./_nuxt/valvetight-CwDzMZ0I.js")
   },
   {
     name: "projects",
     path: "/projects",
-    component: () => import("./_nuxt/index-DaHnpZle.js")
+    component: () => import("./_nuxt/index-BaLmS2dL.js")
   },
   {
     name: "services",
     path: "/services",
-    component: () => import("./_nuxt/index-IQgp7QTO.js")
+    component: () => import("./_nuxt/index-CgO_Je_5.js")
   },
   {
     name: "insights-slug",
     path: "/insights/:slug()",
-    component: () => import("./_nuxt/_slug_-Cp7nVLB1.js")
+    component: () => import("./_nuxt/_slug_-CCLG7Ziu.js")
   },
   {
     name: "oem-valvetights",
@@ -694,7 +699,7 @@ const _routes = [
   {
     name: "services-slug",
     path: "/services/:slug()",
-    component: () => import("./_nuxt/_slug_-BCJfX5Nk.js")
+    component: () => import("./_nuxt/_slug_-s6wJjzZ5.js")
   }
 ];
 const validate = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
@@ -1020,8 +1025,8 @@ const plugins = [
   reveal_snmQhZfipqSXKAciJSK6gyqNJnfbBUO5IgmKus35Q5c
 ];
 const layouts = {
-  default: defineAsyncComponent(() => import("./_nuxt/default-CGKCsIDW.js").then((m) => m.default || m)),
-  landing: defineAsyncComponent(() => import("./_nuxt/landing-Bl-Vj-wp.js").then((m) => m.default || m))
+  default: defineAsyncComponent(() => import("./_nuxt/default-CWjlSFjS.js").then((m) => m.default || m)),
+  landing: defineAsyncComponent(() => import("./_nuxt/landing-CuFfIu1m.js").then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({

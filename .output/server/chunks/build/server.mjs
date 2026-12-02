@@ -606,44 +606,44 @@ const _routes = [
   {
     name: "index",
     path: "/",
-    component: () => import('./index-BvBDK8kz.mjs')
+    component: () => import('./index-C9K7YqrO.mjs')
   },
   {
     name: "contact",
     path: "/contact",
-    component: () => import('./contact-Dk6C6v6d.mjs')
+    component: () => import('./contact-DxTXZKTU.mjs')
   },
   {
     name: "privacy",
     path: "/privacy",
-    component: () => import('./privacy-ByvB5-x6.mjs')
+    component: () => import('./privacy-CFTQcDrS.mjs')
   },
   {
     name: "lp-quote",
     path: "/lp/quote",
     meta: __nuxt_page_meta$1 || {},
-    component: () => import('./quote-D6g5aMhd.mjs')
+    component: () => import('./quote-CPwAs_2K.mjs')
   },
   {
     name: "partners",
     path: "/partners",
-    component: () => import('./partners-D_7Z6boE.mjs')
+    component: () => import('./partners-CbHvlsXU.mjs')
   },
   {
     name: "lp-slug",
     path: "/lp/:slug()",
     meta: __nuxt_page_meta || {},
-    component: () => import('./_slug_-DNFQtDYi.mjs')
+    component: () => import('./_slug_-DzSoNB1d.mjs')
   },
   {
     name: "oem",
     path: "/oem",
-    component: () => import('./index-DUw6AJTK.mjs')
+    component: () => import('./index-DYHL-9wb.mjs')
   },
   {
     name: "oem-modec",
     path: "/oem/modec",
-    component: () => import('./modec-Myc0hKnN.mjs')
+    component: () => import('./modec-DcqDwMj4.mjs')
   },
   {
     name: "thank-you",
@@ -653,47 +653,52 @@ const _routes = [
   {
     name: "oem-slug",
     path: "/oem/:slug()",
-    component: () => import('./_slug_-DX8krdCX.mjs')
+    component: () => import('./_slug_-D-qA6ypt.mjs')
+  },
+  {
+    name: "oem-izomax",
+    path: "/oem/izomax",
+    component: () => import('./izomax-U8mSl_Q6.mjs')
   },
   {
     name: "oem-alcatraz",
     path: "/oem/alcatraz",
-    component: () => import('./alcatraz-T-YdfLNZ.mjs')
+    component: () => import('./alcatraz-Cb1stkzU.mjs')
   },
   {
     name: "oem-ovolifts",
     path: "/oem/ovolifts",
-    component: () => import('./ovolifts-19NV8r2S.mjs')
+    component: () => import('./ovolifts-CdRc4kot.mjs')
   },
   {
     name: "projects-all",
     path: "/projects/all",
-    component: () => import('./all-DwNCKDe3.mjs')
+    component: () => import('./all-DMGIsISM.mjs')
   },
   {
     name: "insights",
     path: "/insights",
-    component: () => import('./index-_3Cjq7xS.mjs')
+    component: () => import('./index-C91nqzvt.mjs')
   },
   {
     name: "oem-valvetight",
     path: "/oem/valvetight",
-    component: () => import('./valvetight-CKb9zatq.mjs')
+    component: () => import('./valvetight-CwDzMZ0I.mjs')
   },
   {
     name: "projects",
     path: "/projects",
-    component: () => import('./index-DaHnpZle.mjs')
+    component: () => import('./index-BaLmS2dL.mjs')
   },
   {
     name: "services",
     path: "/services",
-    component: () => import('./index-IQgp7QTO.mjs')
+    component: () => import('./index-CgO_Je_5.mjs')
   },
   {
     name: "insights-slug",
     path: "/insights/:slug()",
-    component: () => import('./_slug_-Cp7nVLB1.mjs')
+    component: () => import('./_slug_-CCLG7Ziu.mjs')
   },
   {
     name: "oem-valvetights",
@@ -703,7 +708,7 @@ const _routes = [
   {
     name: "services-slug",
     path: "/services/:slug()",
-    component: () => import('./_slug_-BCJfX5Nk.mjs')
+    component: () => import('./_slug_-s6wJjzZ5.mjs')
   }
 ];
 const validate = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
@@ -1029,8 +1034,8 @@ const plugins = [
   reveal_snmQhZfipqSXKAciJSK6gyqNJnfbBUO5IgmKus35Q5c
 ];
 const layouts = {
-  default: defineAsyncComponent(() => import('./default-CGKCsIDW.mjs').then((m) => m.default || m)),
-  landing: defineAsyncComponent(() => import('./landing-Bl-Vj-wp.mjs').then((m) => m.default || m))
+  default: defineAsyncComponent(() => import('./default-CWjlSFjS.mjs').then((m) => m.default || m)),
+  landing: defineAsyncComponent(() => import('./landing-CuFfIu1m.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({

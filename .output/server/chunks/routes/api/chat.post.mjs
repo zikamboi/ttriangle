@@ -447,13 +447,6 @@ const partners = [
     detail: "For lifting enquiries, the equipment choice depends on the load, lift height, duty cycle, site conditions and applicable safety requirements. T Triangle can help frame these details and coordinate a discussion about relevant OVOLIFTS options."
   },
   {
-    name: "Modec",
-    slug: "modec",
-    image: "/images/oems2.webp",
-    short: "Portable valve actuators for safer, faster valve operation.",
-    detail: "Modec is a French manufacturer of portable valve actuators and pneumatic motors. T Triangle Limited supplies and supports the range in Nigeria with the correct adaptors, torque settings, demonstrations and field support."
-  },
-  {
     name: "Valvetight",
     slug: "valvetight",
     image: "/images/oems3.webp",
@@ -468,24 +461,32 @@ const partners = [
     detail: "Alcatraz Interlocks turn safety-critical valve procedures into keyed sequences that cannot be operated out of order. T Triangle supplies, surveys, installs and supports these systems across Nigeria and Namibia."
   },
   {
-    name: "lineriders",
-    slug: "linerider",
-    image: "/images/oems5.webp",
-    short: "Precision bolting and torque technology for industrial joints.",
-    detail: "Bolting applications depend on fastener and joint details, target torque or tension, access and worksite constraints. T Triangle can help gather this information and coordinate a discussion about relevant ALKITRONICS equipment."
+    name: "Izomax",
+    slug: "izomax",
+    image: "/images/oem24.webp",
+    short: "Positive isolation at a live flange without a shutdown.",
+    detail: "T Triangle Limited works with Izomax to deliver AOGV Add On Gate Valve isolations in Nigeria. The technology fits around an existing flange joint and inserts a mechanical spade, creating positive isolation without hot work or a permanent change."
   },
   {
-    name: "ALKITRONIC",
-    slug: "alkitroniz",
-    image: "/images/oems6.webp",
+    name: "DkMC",
+    slug: "dkmc",
+    image: "/images/oem25.webp",
     short: "Specialist industrial technology for application-specific challenges.",
     detail: "A successful technology choice starts with the operational problem, site conditions and the outcome required. T Triangle helps clarify the scope and coordinate a conversation about applicable ALCATRAZ products or support with the relevant supplier."
+  },
+  {
+    name: "Modec",
+    slug: "modec",
+    image: "/images/oems2.webp",
+    short: "Portable valve actuators for safer, faster valve operation.",
+    detail: "Modec is a French manufacturer of portable valve actuators and pneumatic motors. T Triangle Limited supplies and supports the range in Nigeria with the correct adaptors, torque settings, demonstrations and field support."
   }
 ];
-Array.from({ length: 17 }, (_, index) => {
+Array.from({ length: 19 }, (_, index) => {
   const logoNumber = index + 7;
+  const imagePrefix = logoNumber >= 24 ? "oem" : "oems";
   return {
-    image: `/images/oems${logoNumber}.webp`,
+    image: `/images/${imagePrefix}${logoNumber}.webp`,
     alt: `Additional OEM and technology partner logo ${index + 1}`
   };
 });
