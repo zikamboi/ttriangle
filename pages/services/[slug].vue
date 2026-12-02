@@ -144,6 +144,7 @@ const related = services.filter(x => x.slug !== s.slug).slice(0, 3)
           </div>
           <div v-else-if="s.slug === 'flange-management-services'" v-reveal class="mt-10">
             <NuxtLink to="/contact?service=flange-management-services" class="btn btn-red">Send an enquiry</NuxtLink>
+            <NuxtLink to="/oem/dkme" class="ml-4 inline-flex font-semibold text-brand-red">Explore DKME heat exchanger support</NuxtLink>
             <h3 class="mt-8 text-2xl">Request a quotation</h3>
             <p class="mt-3 text-slate-600">
               Send your Flange Management Services requirement to
@@ -182,6 +183,7 @@ const related = services.filter(x => x.slug !== s.slug).slice(0, 3)
           </div>
           <div v-else-if="s.slug === 'safe-isolation-solutions'" v-reveal class="mt-10">
             <h3 class="text-2xl">Request safe isolation support</h3>
+            <NuxtLink to="/oem/dkme" class="mt-3 inline-flex font-semibold text-brand-red">Explore DKME replacement equipment support</NuxtLink>
             <p class="mt-3 text-slate-600">
               Send your Safe Isolation Solutions requirement to
               <a :href="`mailto:${contact.email}`" class="font-semibold text-brand-red">{{ contact.email }}</a>

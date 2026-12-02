@@ -3659,11 +3659,11 @@ const partners = [
     detail: "T Triangle Limited works with Izomax to deliver AOGV Add On Gate Valve isolations in Nigeria. The technology fits around an existing flange joint and inserts a mechanical spade, creating positive isolation without hot work or a permanent change."
   },
   {
-    name: "DkMC",
-    slug: "dkmc",
+    name: "DKME",
+    slug: "dkme",
     image: "/images/oem25.webp",
-    short: "Specialist industrial technology for application-specific challenges.",
-    detail: "A successful technology choice starts with the operational problem, site conditions and the outcome required. T Triangle helps clarify the scope and coordinate a conversation about applicable ALCATRAZ products or support with the relevant supplier."
+    short: "Code-certified heat exchangers, pressure vessels and process equipment.",
+    detail: "T Triangle Limited works with DKME of Korea to support Nigerian operators with shell and tube heat exchangers, replacement tube bundles, pressure vessels, reactors, columns and boilers."
   },
   {
     name: "Modec",
