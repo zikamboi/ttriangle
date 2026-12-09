@@ -1,12 +1,20 @@
 <script setup lang="ts">
 defineProps<{
   project: {
-    slug: string
-    category: string
+    slug?: string
+    category?: string
     title: string
     image: string
     imageAlt: string
-    summary: string
+    summary?: string
+    client?: string
+    location?: string
+    period?: string
+    service?: string
+    serviceSlug?: string
+    need?: string
+    did?: string
+    outcome?: string
   }
   index: number
 }>()
@@ -28,9 +36,20 @@ defineProps<{
       :class="index % 2 ? 'lg:col-start-1 lg:col-span-6 lg:-mr-16' : 'lg:col-start-7 lg:col-span-6 lg:-ml-16'"
       class="relative z-10 -mt-8 bg-brand-mist p-7 shadow-xl sm:p-10 lg:row-start-1 lg:mt-0 lg:p-12"
     >
-      <p class="text-xs font-bold uppercase tracking-[0.2em] text-brand-red">{{ project.category }}</p>
+      <p v-if="project.category || project.service" class="text-xs font-bold uppercase tracking-[0.2em] text-brand-red">{{ project.category || project.service }}</p>
       <h3 class="mt-4 font-display text-3xl font-semibold uppercase leading-tight text-brand sm:text-4xl">{{ project.title }}</h3>
-      <p class="mt-5 max-w-xl leading-7 text-slate-600">{{ project.summary }}</p>
+      <dl v-if="project.client" class="mt-6 grid gap-3 border-y border-slate-300 py-5 sm:grid-cols-2">
+        <div><dt class="text-xs font-bold uppercase tracking-wider text-brand-red">Client</dt><dd class="mt-1 text-sm text-slate-700">{{ project.client }}</dd></div>
+        <div><dt class="text-xs font-bold uppercase tracking-wider text-brand-red">Location</dt><dd class="mt-1 text-sm text-slate-700">{{ project.location }}</dd></div>
+        <div><dt class="text-xs font-bold uppercase tracking-wider text-brand-red">Period</dt><dd class="mt-1 text-sm text-slate-700">{{ project.period }}</dd></div>
+        <div><dt class="text-xs font-bold uppercase tracking-wider text-brand-red">Service</dt><dd class="mt-1 text-sm"><NuxtLink v-if="project.serviceSlug" :to="`/services/${project.serviceSlug}`" class="font-semibold text-brand-red">{{ project.service }}</NuxtLink><span v-else class="text-slate-700">{{ project.service }}</span></dd></div>
+      </dl>
+      <div v-if="project.need" class="mt-6 space-y-5">
+        <div><h4 class="font-bold text-brand">The need</h4><p class="mt-1 leading-7 text-slate-600">{{ project.need }}</p></div>
+        <div><h4 class="font-bold text-brand">What we did</h4><p class="mt-1 leading-7 text-slate-600">{{ project.did }}</p></div>
+        <div><h4 class="font-bold text-brand">The outcome</h4><p class="mt-1 leading-7 text-slate-600">{{ project.outcome }}</p></div>
+      </div>
+      <p v-else-if="project.summary" class="mt-5 max-w-xl leading-7 text-slate-600">{{ project.summary }}</p>
     </div>
   </article>
 </template>

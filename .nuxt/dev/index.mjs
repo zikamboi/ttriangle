@@ -2177,7 +2177,22 @@ _KrxRKhvd1Sq1SDTWKe2UO2q4R8WAIK3kENKN2s_vQs,
 _wH6JrtIxmaSoA8lCPWFnE9z4lQeXW6H5z3l5aymEQw
 ];
 
-const assets = {};
+const assets = {
+  "/index.mjs": {
+    "type": "text/javascript; charset=utf-8",
+    "etag": "\"274ae-z7pDogvijvjoYkyLNez/5LUo+ec\"",
+    "mtime": "2026-12-09T11:42:05.005Z",
+    "size": 160942,
+    "path": "index.mjs"
+  },
+  "/index.mjs.map": {
+    "type": "application/json",
+    "etag": "\"a1995-mqE9zj9jyAP4TqexnGyb2P/N+d8\"",
+    "mtime": "2026-12-09T11:42:05.008Z",
+    "size": 661909,
+    "path": "index.mjs.map"
+  }
+};
 
 function readAsset (id) {
   const serverDir = dirname$1(fileURLToPath(globalThis._importMeta_.url));
@@ -3666,40 +3681,108 @@ const services = [
     enquiryDetails: [],
     faqs: [
       {
-        question: "What equipment does T Triangle rent out?",
-        answer: "Air compressors, hydrostatic test units with chart recorders, diesel pump spreads, torque and controlled bolting tools, ultra high pressure water jetting units, oil spill response equipment, safety equipment and PPE."
+        question: "What equipment is available for rental?",
+        answer: "Availability depends on the equipment type, specification, location and rental period. Share your requirement so suitable options can be checked."
       },
       {
-        question: "Where is the equipment delivered from?",
-        answer: "From T Triangle's Lagos workshop or its Port Harcourt yard, depending on the unit and the site."
+        question: "Can I request equipment for a short-term job?",
+        answer: "Yes. Include the expected dates and duration so availability and logistics can be confirmed for your requirement."
       },
       {
-        question: "Can I rent equipment with an operator?",
-        answer: "Yes. Units are available on dry hire or with trained operators and technicians."
-      },
-      {
-        question: "What rental periods are available?",
-        answer: "Daily, weekly and campaign terms. A campaign term covers the full length of a shutdown, test programme or project."
-      },
-      {
-        question: "Is the equipment suitable for offshore work?",
-        answer: "Compressors, test units and pump units are mounted in certified lifting frames and carry tare and gross weight plates. Tell us the requirements of the installation so that the right certification is supplied with the unit."
-      },
-      {
-        question: "What documents come with a rental unit?",
-        answer: "Each unit carries a T Triangle asset tag and is supplied with its maintenance records and certification."
-      },
-      {
-        question: "What should I send to get a rental quotation?",
-        answer: "The equipment type and duty, quantity, start date, rental period, site location and whether you need operators."
-      },
-      {
-        question: "What if the equipment I need is not on the list?",
-        answer: "Send us the requirement. We will check what can be sourced for your dates and confirm the options."
+        question: "What information should I provide?",
+        answer: "Provide the equipment duty, specification, quantity, rental dates, location and any delivery or site access requirements."
       }
     ]
   }
 ];
+const featuredProjects = [
+  {
+    title: "Safe isolation without a shutdown at Nigeria LNG",
+    image: "/images/service-photos/safe1.webp",
+    imageAlt: "T Triangle technicians setting up DBB Saver safe isolation equipment at Nigeria LNG",
+    client: "Nigeria LNG Limited",
+    location: "GTS24 slug catcher, Bonny Island",
+    period: "2026, ongoing",
+    service: "Safe Isolation Solutions",
+    serviceSlug: "safe-isolation-solutions",
+    need: "A damaged 30 inch flange on the GTS24 slug catcher had to be repaired. Work of this kind normally calls for a shutdown.",
+    did: "We isolated the work area with the Valvetight DBB Saver, which proves a positive isolation behind a passing valve, and prepared the DBB Saver hook up schematic for an NLNG pig trap.",
+    outcome: "The isolation removed the need for a shutdown, so the repair could go ahead while the plant kept running."
+  },
+  {
+    title: "Valve interlock systems for NLNG Train 7",
+    image: "/images/service-photos/Valve-Intrelock.webp",
+    imageAlt: "Alcatraz valve interlock fitted to a valve on the NLNG Train 7 Project",
+    client: "Saipem Contracting Nigeria and Daewoo",
+    location: "NLNG Train 7 Project, Bonny Island",
+    period: "2025 to 2026",
+    service: "Process Safety and Interlocks",
+    serviceSlug: "safe-isolation-solutions",
+    need: "A new LNG train needs its critical valves operated in a fixed, safe sequence from the first day of operation.",
+    did: "We surveyed 442 valve topworks on site, took precision measurements and valve data, and supplied Alcatraz valve interlock systems and single key locks with full documentation.",
+    outcome: "The site survey is complete and the supply of interlocks and single key locks is at an advanced stage."
+  },
+  {
+    title: "Export line touchpoint remediation on the Bonga FPSO",
+    image: "/images/service-photos/Bongo.webp",
+    imageAlt: "T Triangle crew on the Bonga FPSO deck during the export line touchpoint campaign",
+    client: "Shell Nigeria Exploration and Production Company (SNEPCo)",
+    location: "Bonga FPSO, offshore Nigeria",
+    period: "2025 to 2026, ongoing",
+    service: "Asset Integrity and Engineered Access",
+    serviceSlug: "touchpoint-engineering-access-creation",
+    need: "Corrosion develops where a pipe rests on its support. On a live export line the touchpoint cannot be inspected or repaired until the pipe is lifted clear.",
+    did: "We surveyed the touchpoints on the 20 inch and 36 inch export lines, developed the isometrics, and used Ovolifts jacking systems to create engineered access for corrosion remediation.",
+    outcome: "Touchpoints on both export lines are being remediated while the lines stay in service."
+  },
+  {
+    title: "Valve and equipment supply to the Bonga FPSO",
+    image: "/images/service-photos/Bongofspo.webp",
+    imageAlt: "Actuated valves prepared for delivery to the Bonga FPSO",
+    client: "Shell Nigeria Exploration and Production Company (SNEPCo)",
+    location: "Bonga FPSO, offshore Nigeria",
+    period: "2019 to 2026, ongoing",
+    service: "Valve Supply and Procurement",
+    serviceSlug: "valve-optimisation-solutions",
+    need: "An FPSO needs the right valves and spares on board before each maintenance window, built to the original specification.",
+    did: "We have supplied valves worth more than USD 3 million, including customised three way ball valves and hydraulically actuated ball valves from Energy Valves for the 2022 turnaround. We also fabricated and supplied three 20 foot reefer containers, and supplied Weatherford pumps and spares.",
+    outcome: "A supply relationship that has run since 2019."
+  },
+  {
+    title: "Fabrication and hot dip galvanising for NLNG Train 7",
+    image: "/images/service-photos/Gavinising.webp",
+    imageAlt: "Fabrication and site installation works for the NLNG Train 7 Project",
+    client: "Daewoo",
+    location: "NLNG Train 7 Project, Bonny Island",
+    period: "2021 to 2025",
+    service: "Fabrication and Galvanising",
+    serviceSlug: "flange-management-services",
+    need: "Civil works on a project of this size depend on a steady flow of fabricated steel and site materials.",
+    did: "We fabricated and hot dip galvanised insert plates with anchor hooks for slabs, walls and construction joints, fabricated and installed the project fence, and supplied steel plates, cables, tools and consumables.",
+    outcome: "Fabricated steel and materials supplied to the Train 7 construction site from 2021 to 2025."
+  },
+  {
+    title: "Solenoid interlocks for the Port Harcourt Refinery rehabilitation",
+    image: "/images/service-photos/valve3.webp",
+    imageAlt: "Alcatraz solenoid interlock supplied for the Port Harcourt Refinery rehabilitation",
+    client: "Tecnimont Nigeria",
+    location: "Port Harcourt Refining Company, Port Harcourt",
+    period: "2023",
+    service: "Process Safety and Interlocks",
+    serviceSlug: "safe-isolation-solutions",
+    need: "A refinery being brought back into service needs its valve operations tied to the control system, so that a valve can move only when the process allows it.",
+    did: "We supplied 147 Alcatraz solenoid interlocks in two lots, of 107 and 40 units.",
+    outcome: "Interlocked valve operation delivered for the rehabilitation project."
+  }
+];
+featuredProjects.map((project) => ({
+  slug: project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, ""),
+  category: project.service,
+  title: project.title,
+  image: project.image,
+  imageAlt: project.imageAlt,
+  summary: project.outcome
+}));
 const partners = [
   {
     name: "OVOLIFTS",

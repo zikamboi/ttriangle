@@ -1,27 +1,105 @@
 <script setup lang="ts">
-useHead({ title: 'Projects | T Triangle Limited' })
+import { useHead } from '#imports'
+import { contact, featuredProjects, projectGroups } from '../../utils/site'
+
+useHead({
+  title: 'Oil and Gas Engineering Projects in Nigeria | T Triangle Limited',
+  meta: [{ name: 'description', content: 'See T Triangle\'s project work for Nigeria LNG, Shell, ExxonMobil, Seplat and others: valve interlocks, safe isolation without shutdown, FPSO integrity, fabrication and supply.' }],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        ['What kind of projects does T Triangle Limited carry out?', 'Valve interlock supply and installation, safe isolation of live plant, asset integrity and engineered access, valve supply and repair, steel fabrication and hot dip galvanising, process and pipeline services, power and instrumentation work, and specialist procurement.'],
+        ['Which companies has T Triangle worked for?', 'Clients include Nigeria LNG, Shell companies in Nigeria, ExxonMobil, NNPC E&P Limited, Seplat Energy, Saipem, Daewoo and Tecnimont, served directly or through their main contractors.'],
+        ['Has T Triangle worked on NLNG Train 7?', 'Yes. T Triangle supplied valve interlock systems and single key locks, surveyed 442 valve topworks, and fabricated and galvanised steel for the Train 7 Project.'],
+        ['Can T Triangle repair or maintain equipment without a plant shutdown?', 'In many cases, yes. At Nigeria LNG a damaged 30 inch flange was isolated with the DBB Saver so that the repair did not need a shutdown.'],
+        ['Does T Triangle work offshore?', 'Yes. Our offshore work includes the Bonga and Usan FPSOs and fabrication and installation support on board offshore support vessels.'],
+        ['Where does T Triangle operate?', 'From Lagos and Port Harcourt in Nigeria, with a branch in Walvis Bay, Namibia, and an affiliate in Luanda, Angola.'],
+        ['How do I discuss a project with T Triangle?', `Send the scope, the location and your timeline to ${contact.email} or call ${contact.ng.phone}.`]
+      ].map(([question, answer]) => ({
+        '@type': 'Question',
+        name: question,
+        acceptedAnswer: { '@type': 'Answer', text: answer }
+      }))
+    })
+  }]
+})
 </script>
 
 <template>
   <div>
     <PageHero
-      eyebrow="Projects"
-      title="Selected project work"
-      text="Named project assignments across inspection, valve supply, safe isolation, construction and offshore operations."
-    />
+      eyebrow="HOME  >  PROJECTS"
+      title="Selected project work: engineering delivered for Nigeria's energy operators"
+      text="From NLNG Train 7 to the Bonga and Usan FPSOs, T Triangle Limited delivers valve interlocks, safe isolation without shutdown, asset integrity, fabrication and specialist supply for operators and EPC contractors. These are some of the jobs our clients have trusted us with."
+    >
+      <NuxtLink to="/contact?subject=Project%20enquiry" class="btn btn-red mt-8">Discuss Your Project</NuxtLink>
+      <NuxtLink to="/projects/all" class="btn btn-ghost mt-8">View All Projects</NuxtLink>
+    </PageHero>
     <section class="section">
-      <div class="container-x space-y-20">
-        <ProjectFeature v-for="(project, i) in projects.slice(0, 3)" :key="project.slug" :project="project" :index="i" />
-        <div class="mt-16 flex flex-col gap-6 bg-brand-dark p-8 text-white sm:flex-row sm:items-center sm:justify-between sm:p-10">
-          <div class="max-w-2xl">
-            <p class="eyebrow !text-white">Project portfolio</p>
-            <h2 class="font-display text-3xl font-semibold uppercase !text-white sm:text-4xl">See more of our projects</h2>
-            <p class="mt-3 text-white/70">Browse the full selection of project examples.</p>
-          </div>
-          <NuxtLink to="/projects/all" class="btn btn-red shrink-0">See More Projects</NuxtLink>
+      <div class="container-x">
+        <h2 class="text-4xl sm:text-5xl">Our track record at a glance</h2>
+        <div class="mt-8 grid border-y border-slate-200 sm:grid-cols-2 lg:grid-cols-5">
+          <div class="border-b border-slate-200 p-6 sm:border-r lg:border-b-0"><strong class="block font-display text-5xl text-brand-red">26+</strong><p class="mt-2 text-sm">Completed projects</p></div>
+          <div class="border-b border-slate-200 p-6 sm:border-r lg:border-b-0"><strong class="block font-display text-5xl text-brand-red">13+</strong><p class="mt-2 text-sm">Active projects</p></div>
+          <div class="border-b border-slate-200 p-6 sm:border-r lg:border-b-0"><strong class="block font-display text-5xl text-brand-red">12+</strong><p class="mt-2 text-sm">Major clients</p></div>
+          <div class="border-b border-slate-200 p-6 sm:border-r lg:border-b-0"><strong class="block font-display text-5xl text-brand-red">98%</strong><p class="mt-2 text-sm">On time delivery</p></div>
+          <div class="p-6"><strong class="block font-display text-5xl text-brand-red">Since 2017</strong><p class="mt-2 text-sm">100% Nigerian owned, with offices in Lagos, Port Harcourt, Walvis Bay and Luanda</p></div>
+        </div>
+        <h2 class="mt-16 text-4xl sm:text-5xl">Who we deliver for</h2>
+        <p class="mt-5 max-w-5xl text-lg leading-8 text-slate-700">Our work is carried out for operators, EPC contractors and industrial groups, directly or through their main contractors. They include Nigeria LNG, Shell companies in Nigeria (SPDC, SNEPCo and Shell Nigeria Gas), ExxonMobil, NNPC E&P Limited, Seplat Energy, Saipem, Daewoo, Tecnimont, Dangote Refinery, Egbin Power and Flour Mills of Nigeria.</p>
+      </div>
+    </section>
+    <section class="section bg-brand-mist">
+      <div class="container-x">
+        <h2 class="text-4xl sm:text-5xl">Featured projects</h2>
+        <p class="mt-5 max-w-4xl text-lg text-slate-700">Six jobs that show how we work: specialist technology, a trained Nigerian team and delivery inside a live plant or a running project.</p>
+        <div class="mt-12 space-y-16">
+          <ProjectFeature v-for="(project, i) in featuredProjects" :key="project.title" :project="project" :index="i" />
         </div>
       </div>
     </section>
+    <section class="section">
+      <div class="container-x">
+        <h2 class="text-4xl sm:text-5xl">More project work</h2>
+        <p class="mt-5 text-lg text-slate-700">A wider selection of completed and current jobs, grouped by the kind of work.</p>
+        <div class="mt-10 space-y-14">
+          <div v-for="group in projectGroups" :key="group.title">
+            <h3 class="text-2xl text-brand">{{ group.title }}</h3>
+            <div class="mt-5 overflow-x-auto border-t-2 border-brand">
+              <table class="w-full min-w-[760px] text-left"><thead><tr class="border-b border-slate-300 text-xs uppercase tracking-wider text-brand"><th class="py-4 pr-4">Project</th><th class="py-4 pr-4">Client</th><th class="py-4 pr-4">Year</th><th class="py-4">What we did</th></tr></thead><tbody><tr v-for="row in group.projects" :key="row[0]" class="border-b border-slate-200 align-top"><td class="py-5 pr-4 font-semibold">{{ row[0] }}</td><td class="py-5 pr-4">{{ row[1] }}</td><td class="py-5 pr-4">{{ row[2] }}</td><td class="py-5 text-slate-600">{{ row[3] }}</td></tr></tbody></table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-brand-dark text-white">
+      <div class="container-x">
+        <h2 class="text-4xl !text-white sm:text-5xl">How we deliver</h2>
+        <ul class="mt-8 space-y-4"><li v-for="item in ['Quality control at every stage of the job','A dedicated project manager and one point of contact for the client','Real time reporting and open communication','Lessons learned recorded and carried into the next job','Certified ISO 9001, ISO 14001 and ISO 45001 management systems']" :key="item" class="flex gap-3"><span class="text-brand-red">▲</span><span>{{ item }}</span></li></ul>
+        <h2 class="mt-14 text-4xl !text-white sm:text-5xl">Related T Triangle services</h2>
+        <p class="mt-5 max-w-5xl text-white/75">Each project above was delivered through one of our service lines.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container-x">
+        <h2 class="text-4xl sm:text-5xl">Frequently asked questions</h2>
+        <div class="mt-8 space-y-5">
+          <article v-for="faq in [
+            ['What kind of projects does T Triangle Limited carry out?', 'Valve interlock supply and installation, safe isolation of live plant, asset integrity and engineered access, valve supply and repair, steel fabrication and hot dip galvanising, process and pipeline services, power and instrumentation work, and specialist procurement.'],
+            ['Which companies has T Triangle worked for?', 'Clients include Nigeria LNG, Shell companies in Nigeria, ExxonMobil, NNPC E&P Limited, Seplat Energy, Saipem, Daewoo and Tecnimont, served directly or through their main contractors.'],
+            ['Has T Triangle worked on NLNG Train 7?', 'Yes. T Triangle supplied valve interlock systems and single key locks, surveyed 442 valve topworks, and fabricated and galvanised steel for the Train 7 Project.'],
+            ['Can T Triangle repair or maintain equipment without a plant shutdown?', 'In many cases, yes. At Nigeria LNG a damaged 30 inch flange was isolated with the DBB Saver so that the repair did not need a shutdown.'],
+            ['Does T Triangle work offshore?', 'Yes. Our offshore work includes the Bonga and Usan FPSOs and fabrication and installation support on board offshore support vessels.'],
+            ['Where does T Triangle operate?', 'From Lagos and Port Harcourt in Nigeria, with a branch in Walvis Bay, Namibia, and an affiliate in Luanda, Angola.'],
+            ['How do I discuss a project with T Triangle?', `Send the scope, the location and your timeline to ${contact.email} or call ${contact.ng.phone}.`]
+          ]" :key="faq[0]" class="border-t border-slate-200 pt-5"><h3 class="font-bold">{{ faq[0] }}</h3><p class="mt-2 text-slate-600">{{ faq[1] }}</p></article>
+        </div>
+      </div>
+    </section>
+    
     <CtaBand />
   </div>
 </template>

@@ -459,91 +459,155 @@ export const services = [
     enquiryDetails: [],
     faqs: [
       {
-        question: 'What equipment does T Triangle rent out?',
-        answer: 'Air compressors, hydrostatic test units with chart recorders, diesel pump spreads, torque and controlled bolting tools, ultra high pressure water jetting units, oil spill response equipment, safety equipment and PPE.'
+        question: 'What equipment is available for rental?',
+        answer: 'Availability depends on the equipment type, specification, location and rental period. Share your requirement so suitable options can be checked.'
       },
       {
-        question: 'Where is the equipment delivered from?',
-        answer: "From T Triangle's Lagos workshop or its Port Harcourt yard, depending on the unit and the site."
+        question: 'Can I request equipment for a short-term job?',
+        answer: 'Yes. Include the expected dates and duration so availability and logistics can be confirmed for your requirement.'
       },
       {
-        question: 'Can I rent equipment with an operator?',
-        answer: 'Yes. Units are available on dry hire or with trained operators and technicians.'
-      },
-      {
-        question: 'What rental periods are available?',
-        answer: 'Daily, weekly and campaign terms. A campaign term covers the full length of a shutdown, test programme or project.'
-      },
-      {
-        question: 'Is the equipment suitable for offshore work?',
-        answer: 'Compressors, test units and pump units are mounted in certified lifting frames and carry tare and gross weight plates. Tell us the requirements of the installation so that the right certification is supplied with the unit.'
-      },
-      {
-        question: 'What documents come with a rental unit?',
-        answer: 'Each unit carries a T Triangle asset tag and is supplied with its maintenance records and certification.'
-      },
-      {
-        question: 'What should I send to get a rental quotation?',
-        answer: 'The equipment type and duty, quantity, start date, rental period, site location and whether you need operators.'
-      },
-      {
-        question: 'What if the equipment I need is not on the list?',
-        answer: 'Send us the requirement. We will check what can be sourced for your dates and confirm the options.'
+        question: 'What information should I provide?',
+        answer: 'Provide the equipment duty, specification, quantity, rental dates, location and any delivery or site access requirements.'
       }
     ]
   }
 ]
 
-export const projects = [
+export const featuredProjects = [
   {
-    slug: 'seplat-oben-emissions-inspection',
-    category: 'Inspection and emissions detection',
-    title: 'Seplat Oben Gas Plant Fugitive Emission Inspection and Flare Detection',
-    image: '/images/service-photos/oil.webp',
-    imageAlt: 'Oil and gas facility',
-    summary: 'Fugitive emission inspection and flare detection at Seplat Oben Gas Plant.'
+    title: 'Safe isolation without a shutdown at Nigeria LNG',
+    image: '/images/service-photos/safe1.webp',
+    imageAlt: 'T Triangle technicians setting up DBB Saver safe isolation equipment at Nigeria LNG',
+    client: 'Nigeria LNG Limited',
+    location: 'GTS24 slug catcher, Bonny Island',
+    period: '2026, ongoing',
+    service: 'Safe Isolation Solutions',
+    serviceSlug: 'safe-isolation-solutions',
+    need: 'A damaged 30 inch flange on the GTS24 slug catcher had to be repaired. Work of this kind normally calls for a shutdown.',
+    did: 'We isolated the work area with the Valvetight DBB Saver, which proves a positive isolation behind a passing valve, and prepared the DBB Saver hook up schematic for an NLNG pig trap.',
+    outcome: 'The isolation removed the need for a shutdown, so the repair could go ahead while the plant kept running.'
   },
   {
-    slug: 'shell-bonga-valve-supply-2022-tamap',
-    category: 'Valve manufacturing and supply',
-    title: 'Manufacturing and Supply of Customized 3-Way Ball Valves and Hydraulic-Actuated Ball Valves for Shell Bonga FPSO - 2022 TAMAP',
-    image: '/images/service-photos/valve1.webp',
-    imageAlt: 'Industrial ball valve equipment',
-    summary: 'Manufacturing and supply of customized 3-way ball valves and ball valves with hydraulic actuators (ENERGY VALVES) for Shell Bonga FPSO during the 2022 TAMAP.'
+    title: 'Valve interlock systems for NLNG Train 7',
+    image: '/images/service-photos/Valve-Intrelock.webp',
+    imageAlt: 'Alcatraz valve interlock fitted to a valve on the NLNG Train 7 Project',
+    client: 'Saipem Contracting Nigeria and Daewoo',
+    location: 'NLNG Train 7 Project, Bonny Island',
+    period: '2025 to 2026',
+    service: 'Process Safety and Interlocks',
+    serviceSlug: 'safe-isolation-solutions',
+    need: 'A new LNG train needs its critical valves operated in a fixed, safe sequence from the first day of operation.',
+    did: 'We surveyed 442 valve topworks on site, took precision measurements and valve data, and supplied Alcatraz valve interlock systems and single key locks with full documentation.',
+    outcome: 'The site survey is complete and the supply of interlocks and single key locks is at an advanced stage.'
   },
   {
-    slug: 'shell-bonga-safe-isolation-dbb-saver',
-    category: 'Safe isolation',
-    title: 'Safe Isolation of a Passing Valve at Shell Bonga FPSO Using DBB SAVER Technology',
-    image: '/images/service-photos/safe2.webp',
-    imageAlt: 'Safe isolation equipment',
-    summary: 'DBB SAVER technology was used to isolate a passing valve and create a safe work area without shutting down Shell Bonga FPSO.'
+    title: 'Export line touchpoint remediation on the Bonga FPSO',
+    image: '/images/service-photos/Bongo.webp',
+    imageAlt: 'T Triangle crew on the Bonga FPSO deck during the export line touchpoint campaign',
+    client: 'Shell Nigeria Exploration and Production Company (SNEPCo)',
+    location: 'Bonga FPSO, offshore Nigeria',
+    period: '2025 to 2026, ongoing',
+    service: 'Asset Integrity and Engineered Access',
+    serviceSlug: 'touchpoint-engineering-access-creation',
+    need: 'Corrosion develops where a pipe rests on its support. On a live export line the touchpoint cannot be inspected or repaired until the pipe is lifted clear.',
+    did: 'We surveyed the touchpoints on the 20 inch and 36 inch export lines, developed the isometrics, and used Ovolifts jacking systems to create engineered access for corrosion remediation.',
+    outcome: 'Touchpoints on both export lines are being remediated while the lines stay in service.'
   },
   {
-    slug: 'nlng-train-7-insert-plates',
-    category: 'Construction materials',
-    title: 'Insert Plates with Anchor Hooks for Slabs, Walls, and Construction Joints - NLNG Train 7 Project',
-    image: '/images/service-photos/const.webp',
-    imageAlt: 'Construction project site',
-    summary: 'Insert plates with anchor hooks for slabs, walls, and construction joints for the NLNG Train 7 Project.'
+    title: 'Valve and equipment supply to the Bonga FPSO',
+    image: '/images/service-photos/Bongofspo.webp',
+    imageAlt: 'Actuated valves prepared for delivery to the Bonga FPSO',
+    client: 'Shell Nigeria Exploration and Production Company (SNEPCo)',
+    location: 'Bonga FPSO, offshore Nigeria',
+    period: '2019 to 2026, ongoing',
+    service: 'Valve Supply and Procurement',
+    serviceSlug: 'valve-optimisation-solutions',
+    need: 'An FPSO needs the right valves and spares on board before each maintenance window, built to the original specification.',
+    did: 'We have supplied valves worth more than USD 3 million, including customised three way ball valves and hydraulically actuated ball valves from Energy Valves for the 2022 turnaround. We also fabricated and supplied three 20 foot reefer containers, and supplied Weatherford pumps and spares.',
+    outcome: 'A supply relationship that has run since 2019.'
   },
   {
-    slug: 'bonga-fpso-reefer-container-replacement',
-    category: 'Offshore equipment replacement',
-    title: 'Replacement of Bonga FPSO Containerized Refrigerator with Three 20 ft Reefer Containers',
-    image: '/images/service-photos/marine.webp',
-    imageAlt: 'Offshore marine facility',
-    summary: 'The Bonga FPSO containerized refrigerator was replaced with three 20 ft reefer containers.'
+    title: 'Fabrication and hot dip galvanising for NLNG Train 7',
+    image: '/images/service-photos/Gavinising.webp',
+    imageAlt: 'Fabrication and site installation works for the NLNG Train 7 Project',
+    client: 'Daewoo',
+    location: 'NLNG Train 7 Project, Bonny Island',
+    period: '2021 to 2025',
+    service: 'Fabrication and Galvanising',
+    serviceSlug: 'flange-management-services',
+    need: 'Civil works on a project of this size depend on a steady flow of fabricated steel and site materials.',
+    did: 'We fabricated and hot dip galvanised insert plates with anchor hooks for slabs, walls and construction joints, fabricated and installed the project fence, and supplied steel plates, cables, tools and consumables.',
+    outcome: 'Fabricated steel and materials supplied to the Train 7 construction site from 2021 to 2025.'
   },
   {
-    slug: 'nlng-train-7-temporary-fence',
-    category: 'Fabrication',
-    title: 'Fabrication of Temporary Fence Structure for NLNG Train 7 Project',
-    image: '/images/service-photos/industrial.webp',
-    imageAlt: 'Industrial fabrication facility',
-    summary: 'Fabrication of a temporary fence structure for the NLNG Train 7 Project.'
+    title: 'Solenoid interlocks for the Port Harcourt Refinery rehabilitation',
+    image: '/images/service-photos/valve3.webp',
+    imageAlt: 'Alcatraz solenoid interlock supplied for the Port Harcourt Refinery rehabilitation',
+    client: 'Tecnimont Nigeria',
+    location: 'Port Harcourt Refining Company, Port Harcourt',
+    period: '2023',
+    service: 'Process Safety and Interlocks',
+    serviceSlug: 'safe-isolation-solutions',
+    need: 'A refinery being brought back into service needs its valve operations tied to the control system, so that a valve can move only when the process allows it.',
+    did: 'We supplied 147 Alcatraz solenoid interlocks in two lots, of 107 and 40 units.',
+    outcome: 'Interlocked valve operation delivered for the rehabilitation project.'
   }
 ]
+
+export const projectGroups = [
+  {
+    title: 'Process safety, valves and interlocks',
+    projects: [
+      ['AKK gas pipeline pig traps', 'AKK Project', '2023', 'Supplied and installed Alcatraz interlocks with sequence control units on 5 pig trap systems'],
+      ['Butterfly valve repair', 'Flour Mills of Nigeria', '2026', 'Repaired and calibrated 20 butterfly valves'],
+      ['Valve supply', 'Shell companies in Nigeria', '2023 to 2025', 'Supplied ball, check, butterfly and control valves, with valve spares']
+    ]
+  },
+  {
+    title: 'Asset integrity, inspection and emissions',
+    projects: [
+      ['Usan FPSO pipe support campaign', 'ExxonMobil', '2025', 'Supplied Ovolifts jacks, with training'],
+      ['LNG pump column and storage tank inspection', 'Nigeria LNG', '2026', 'Boroscopic inspection'],
+      ['Oben Gas Plant', 'Seplat Energy', '2021 to 2023', 'Fugitive emission inspection, flare measurement, leak detection and repair'],
+      ['Amukpe Gas Plant', 'Seplat Energy', '2023', 'Leak detection and repair, with calibration and on site training on the PHX42 analyser'],
+      ['OML 13 and BFS II projects', 'EPC contractors', '2022 to 2023', 'Blasting and painting of pipes, separator vessels and structures']
+    ]
+  },
+  {
+    title: 'Fabrication, construction and offshore support',
+    projects: [
+      ['Sapele gas scrubber and heating mechanism', 'Inez Global', '2022', 'Front end and detailed engineering design, construction, installation and commissioning'],
+      ['Agbada closed drain skid', 'SPDC, through Hazcon', '2019', 'Drawing review, shop and weld map drawings, procurement, MPI testing, blasting and painting, on skid instrumentation, factory acceptance test and load out'],
+      ['Ewo field support', 'GHL and Marine Platforms', '2022 to 2023', 'Procurement, fabrication and installation support on board the Normand Sirius'],
+      ['Brawal Onne', 'Century Energy and Marine Platforms', '2022', 'Fabrication and installation support on board the Boka Pegasus, with ROV and winch mobilisation'],
+      ['Bonga engineering support', 'SNEPCo, through Marine Platforms', '2019', 'Fabricated a riser recovery frame, padeyes, drip trays, diving LARS grillages and a hang off frame'],
+      ['Akpo light well intervention', 'Total, through Marine Platforms', '2019', 'Fabricated moonpool grillages, a coiled tubing deployment frame and an ROV tooling basket refurbishment'],
+      ['Helipad', 'Elcrest E&P', '2023', 'Engineering design and construction'],
+      ['Insulated equipment container', 'Daystar Power', '2025', 'Built a 40 foot insulated container with 60 minute fire rated Rockwool panels and a raised floor']
+    ]
+  },
+  {
+    title: 'Power, instrumentation and specialist supply',
+    projects: [
+      ['Imo River AGG station, OML 11', 'NNPC E&P Limited', '2024', 'Supplied and installed 250 UPS batteries'],
+      ['Oloma flow station, Bonny, OML 11', 'NNPC E&P Limited', '2024', 'Supplied, installed and modified a UPS system with 50 batteries'],
+      ['Pressure reduction and metering station', 'Shell Nigeria Gas', '2024 to 2025', 'Supplied and hot swap installed 63 UPS batteries'],
+      ['250 kWp solar power system', 'SPIE', '2023', 'Installation and commissioning support'],
+      ['50 kVA solar power system', 'Accentgate', '2024', 'Supply and installation'],
+      ['Analyser equipment and spares', 'Nigeria LNG', '2022 to 2026', 'Supplied Teledyne analysers, detectors and spares']
+    ]
+  }
+]
+
+export const projects = featuredProjects.map(project => ({
+  slug: project.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  category: project.service,
+  title: project.title,
+  image: project.image,
+  imageAlt: project.imageAlt,
+  summary: project.outcome
+}))
 
 export const partners = [
   {
