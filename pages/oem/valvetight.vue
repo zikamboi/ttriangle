@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useHead } from '#imports'
 useHead({
   title: 'Valvetight DBB Saver in Nigeria | Safe Isolation | T Triangle',
   meta: [{

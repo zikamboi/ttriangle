@@ -388,36 +388,107 @@ export const services = [
     image: '/images/service-photos/industrial.webp',
     detailImages: ['/images/service-photos/industrial.webp', '/images/service-photos/fluid1.webp'],
     short: 'Temporary equipment rental options coordinated to your application and work schedule.',
-    headline: 'Equipment Rental Services',
-    intro: 'Temporary equipment can help meet a short-term, project-specific or maintenance requirement. T Triangle Limited reviews the intended duty, technical specification, rental period and site conditions, then coordinates suitable options subject to availability and confirmed scope.\n\nRental requirements vary by equipment type and location. Availability, suitability, transport and any supporting services are confirmed before a quotation is finalised.',
-    scope: [
-      'Rental requirement review: Clarify equipment type, duty, quantity and technical specifications.',
-      'Sourcing and availability: Coordinate suitable rental options and confirm availability for the requested period.',
-      'Rental planning: Review duration, delivery and collection requirements, location and site access.',
-      'Handover coordination: Confirm equipment information and handover arrangements included in the agreed scope.'
+    headline: 'Equipment rental services in Nigeria: compressors, test units, pumps and tooling, ready for site',
+    intro: 'T Triangle Limited rents out a maintained fleet of air compressors, hydrostatic test units, pump spreads, torque tools and water jetting units for shutdowns, commissioning campaigns and emergency response. Every unit is delivered from Lagos or Port Harcourt, on its own or with trained operators.',
+    rentalProblemRows: [
+      ['Equipment is bought for one campaign', 'Capital is tied up in a unit that then sits idle and still needs maintenance'],
+      ['A hired unit arrives without certification or records', 'It is turned back at the gate or fails the site inspection'],
+      ['The unit has no lifting frame or weight plate', 'Lifting and offshore mobilisation are delayed'],
+      ['Equipment arrives without a competent operator', 'The crew loses time, or the unit is run outside its limits'],
+      ['A breakdown with no backup', 'The shutdown or test programme overruns']
     ],
-    howWeWork: '1. Share the equipment requirement, intended use, location and rental dates.\n\n2. We review the technical duty, site conditions and logistics.\n\n3. Suitable options, availability and commercial terms are confirmed.\n\n4. Delivery and handover are coordinated within the agreed scope.',
-    enquiry: 'Please provide the equipment type and purpose, required specification, quantity, rental period, location and delivery or access requirements.',
-    enquiryDetails: [
-      'Equipment type and intended application',
-      'Required capacity or technical specification',
+    rentalBenefitRows: [
+      ['T Triangle asset tag on every unit', 'Each unit is traceable to its maintenance record'],
+      ['Tare and gross weight plate', 'Lifting can be planned before the unit arrives'],
+      ['Certified lifting frame', 'Units are ready for crane handling and for offshore and site mobilisation'],
+      ['Maintenance records and certification', 'The paperwork travels with the unit'],
+      ['Dry hire or with operators', 'Use your own crew, or have our trained operators run the unit'],
+      ['Daily, weekly or campaign terms', 'Pay for the period the job needs'],
+      ['Delivery from Lagos or the Port Harcourt yard', 'Short mobilisation to sites in the Lagos area and the Niger Delta']
+    ],
+    rentalEquipment: [
+      ['Air compressors', 'Atlas Copco XRYS 577 high pressure diesel compressor', 'Instrument and plant air, nitrogen generation support, blasting, pneumatic tooling'],
+      ['Air compressors', 'Atlas Copco XAHS 186 portable diesel compressor', 'Plant and utility air, blasting, pneumatic tools and air driven test pumps'],
+      ['Hydrostatic test units', 'Hydratron DHDA66 air driven high pressure test unit', 'Calibrated pressure testing of pipelines, spools and vessels'],
+      ['Hydrostatic test units', 'Hydratron DHDA118 air driven high pressure test unit', 'Calibrated pressure testing of pipelines, spools and vessels'],
+      ['Test recording', 'Barton chart recorders', 'A recorded pressure chart for each test'],
+      ['Pump spreads', 'Diesel pump unit TTL FP 001 (tare weight 1,728 kg)', 'Dewatering, flooding, flushing, fluid transfer and mud pumping'],
+      ['Pump spreads', 'Diesel pump unit TTL LP 002 (tare weight 1,360 kg)', 'Dewatering, flooding, flushing, fluid transfer and mud pumping'],
+      ['Pump spreads', 'Peerless and Sykes pump sets', 'Pump spreads sized and manifolded to the flow and head of the job'],
+      ['Torque and bolting', 'alkitronic torque tools and controlled bolting equipment', 'Flange management, controlled bolting and joint tightening, with trained technicians'],
+      ['Water jetting', 'Ultra high pressure water jetting units, up to 3,000 bar', 'Surface preparation, heat exchanger and pipe cleaning, tank cleaning and cold cutting, with operators'],
+      ['Spill response and safety', 'Oil spill response equipment, Tier 1 and Tier 2', 'Standby and response cover for marine and site operations'],
+      ['Spill response and safety', 'Safety equipment and PPE', 'Site and shutdown support']
+    ],
+    rentalHow: [
+      'Share the requirement. Tell us the equipment type, capacity or specification, quantity, start date, duration and site.',
+      'We review it. Our team checks the duty, the site conditions and the availability of the unit for your dates.',
+      'Options and terms are confirmed. You receive the unit details, the rental period, the rate basis and whether operators are included.',
+      'Delivery and handover. The unit is delivered from Lagos or Port Harcourt with its records, and handed over at site.',
+      'Support during the rental. Our operators run the unit where you have asked for them, and we stay on call for the rental period.',
+      'Collection. At the end of the period the unit is collected and checked back into the fleet.'
+    ],
+    rentalSend: [
+      'Equipment type and the duty it must meet, such as pressure, flow, head or torque',
       'Quantity',
-      'Rental start date and duration',
-      'Site location and access requirements',
-      'Delivery, collection or supporting service requirements'
+      'Start date and rental period',
+      'Site location and access, onshore or offshore',
+      'Whether you need operators or technicians',
+      'Any delivery, lifting or certification requirements of the site'
     ],
+    rentalApplications: [
+      ['Shutdowns and turnarounds', 'Air compressors, torque and bolting tools, water jetting units'],
+      ['Pre commissioning and commissioning', 'Hydrostatic test units, chart recorders, compressors, pump spreads'],
+      ['Pipeline flooding, cleaning and gauging', 'Pump spreads, compressors'],
+      ['Hydrostatic and leak testing', 'Test units, chart recorders, compressors'],
+      ['Dewatering, flushing and fluid transfer', 'Diesel pump units and pump sets'],
+      ['Heat exchanger, pipe and tank cleaning', 'Water jetting units'],
+      ['Emergency response', 'Pump spreads, compressors, oil spill response equipment']
+    ],
+    rentalReasons: [
+      ['A fleet our own crews depend on', "The same units support T Triangle's process and pipeline services"],
+      ['Operators who know the equipment', 'Units can be supplied with trained operators and technicians'],
+      ['Two delivery points', 'Lagos workshop and Port Harcourt yard'],
+      ['Certified management systems', 'ISO 9001, ISO 14001 and ISO 45001'],
+      ['A Nigerian company', '100% Nigerian owned, NCDMB registered, and a registered vendor on NipeX, with Nigeria LNG and with Shell Nigeria'],
+      ['One accountable contact', 'The requirement, the delivery and the handover are handled by one team']
+    ],
+    scope: [],
+    howWeWork: '',
+    enquiry: '',
+    enquiryDetails: [],
     faqs: [
       {
-        question: 'What equipment is available for rental?',
-        answer: 'Availability depends on the equipment type, specification, location and rental period. Share your requirement so suitable options can be checked.'
+        question: 'What equipment does T Triangle rent out?',
+        answer: 'Air compressors, hydrostatic test units with chart recorders, diesel pump spreads, torque and controlled bolting tools, ultra high pressure water jetting units, oil spill response equipment, safety equipment and PPE.'
       },
       {
-        question: 'Can I request equipment for a short-term job?',
-        answer: 'Yes. Include the expected dates and duration so availability and logistics can be confirmed for your requirement.'
+        question: 'Where is the equipment delivered from?',
+        answer: "From T Triangle's Lagos workshop or its Port Harcourt yard, depending on the unit and the site."
       },
       {
-        question: 'What information should I provide?',
-        answer: 'Provide the equipment duty, specification, quantity, rental dates, location and any delivery or site access requirements.'
+        question: 'Can I rent equipment with an operator?',
+        answer: 'Yes. Units are available on dry hire or with trained operators and technicians.'
+      },
+      {
+        question: 'What rental periods are available?',
+        answer: 'Daily, weekly and campaign terms. A campaign term covers the full length of a shutdown, test programme or project.'
+      },
+      {
+        question: 'Is the equipment suitable for offshore work?',
+        answer: 'Compressors, test units and pump units are mounted in certified lifting frames and carry tare and gross weight plates. Tell us the requirements of the installation so that the right certification is supplied with the unit.'
+      },
+      {
+        question: 'What documents come with a rental unit?',
+        answer: 'Each unit carries a T Triangle asset tag and is supplied with its maintenance records and certification.'
+      },
+      {
+        question: 'What should I send to get a rental quotation?',
+        answer: 'The equipment type and duty, quantity, start date, rental period, site location and whether you need operators.'
+      },
+      {
+        question: 'What if the equipment I need is not on the list?',
+        answer: 'Send us the requirement. We will check what can be sourced for your dates and confirm the options.'
       }
     ]
   }

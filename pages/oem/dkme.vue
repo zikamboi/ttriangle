@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useHead } from '#imports'
 useHead({
   title: 'DKME Heat Exchangers in Nigeria | T Triangle Limited',
   meta: [{
