@@ -2177,22 +2177,7 @@ _KrxRKhvd1Sq1SDTWKe2UO2q4R8WAIK3kENKN2s_vQs,
 _wH6JrtIxmaSoA8lCPWFnE9z4lQeXW6H5z3l5aymEQw
 ];
 
-const assets = {
-  "/index.mjs": {
-    "type": "text/javascript; charset=utf-8",
-    "etag": "\"274ae-z7pDogvijvjoYkyLNez/5LUo+ec\"",
-    "mtime": "2026-12-09T11:42:05.005Z",
-    "size": 160942,
-    "path": "index.mjs"
-  },
-  "/index.mjs.map": {
-    "type": "application/json",
-    "etag": "\"a1995-mqE9zj9jyAP4TqexnGyb2P/N+d8\"",
-    "mtime": "2026-12-09T11:42:05.008Z",
-    "size": 661909,
-    "path": "index.mjs.map"
-  }
-};
+const assets = {};
 
 function readAsset (id) {
   const serverDir = dirname$1(fileURLToPath(globalThis._importMeta_.url));

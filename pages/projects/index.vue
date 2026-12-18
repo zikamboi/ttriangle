@@ -1,6 +1,23 @@
 <script setup lang="ts">
 import { useHead } from '#imports'
+import { ref } from 'vue'
 import { contact, featuredProjects, projectGroups } from '../../utils/site'
+
+const projectImages = Array.from({ length: 10 }, (_, index) => ({
+  src: `/images/service-photos/field${index + 1}.webp`,
+  alt: `T Triangle project image ${index + 1}`
+}))
+const galleryOpen = ref(false)
+const selectedProjectImage = ref(projectImages[0])
+
+const openProjectImage = (image: (typeof projectImages)[number]) => {
+  selectedProjectImage.value = image
+}
+
+const closeGallery = () => {
+  galleryOpen.value = false
+  selectedProjectImage.value = projectImages[0]
+}
 
 useHead({
   title: 'Oil and Gas Engineering Projects in Nigeria | T Triangle Limited',
@@ -35,7 +52,7 @@ useHead({
       title="Selected project work: engineering delivered for Nigeria's energy operators"
       text="From NLNG Train 7 to the Bonga and Usan FPSOs, T Triangle Limited delivers valve interlocks, safe isolation without shutdown, asset integrity, fabrication and specialist supply for operators and EPC contractors. These are some of the jobs our clients have trusted us with."
     >
-      <NuxtLink to="/contact?subject=Project%20enquiry" class="btn btn-red mt-8">Discuss Your Project</NuxtLink>
+      <button type="button" class="btn btn-red mt-8" aria-haspopup="dialog" @click="galleryOpen = true">Project Images</button>
       <NuxtLink to="/projects/all" class="btn btn-ghost mt-8">View All Projects</NuxtLink>
     </PageHero>
     <section class="section">
@@ -101,5 +118,48 @@ useHead({
     </section>
     
     <CtaBand />
+
+    <div
+      v-if="galleryOpen"
+      class="fixed inset-0 z-[100] flex items-center justify-center bg-brand-dark/95 p-4 sm:p-8"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project images"
+      @click.self="closeGallery"
+      @keydown.esc="closeGallery"
+    >
+      <div class="relative max-h-[92vh] w-full max-w-6xl overflow-y-auto bg-white p-4 shadow-2xl sm:p-6">
+        <button
+          type="button"
+          class="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-brand-dark text-2xl text-white"
+          aria-label="Close project images"
+          @click="closeGallery"
+        >
+          &times;
+        </button>
+
+        <h2 class="pr-14 font-display text-3xl text-brand sm:text-4xl">Project Images</h2>
+        <div class="mt-5 overflow-hidden bg-brand-dark">
+          <img
+            :src="selectedProjectImage.src"
+            :alt="selectedProjectImage.alt"
+            class="max-h-[58vh] w-full object-contain"
+          />
+        </div>
+        <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-5">
+          <button
+            v-for="image in projectImages"
+            :key="image.src"
+            type="button"
+            class="overflow-hidden border-2 bg-brand-dark transition"
+            :class="selectedProjectImage.src === image.src ? 'border-brand-red' : 'border-transparent hover:border-brand'"
+            :aria-label="`View ${image.alt}`"
+            @click="openProjectImage(image)"
+          >
+            <img :src="image.src" :alt="image.alt" loading="lazy" class="aspect-[4/3] w-full object-cover" />
+          </button>
+        </div>
+      </div>
+    </div>
   </div>
 </template>

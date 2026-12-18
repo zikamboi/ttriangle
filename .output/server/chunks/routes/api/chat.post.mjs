@@ -505,7 +505,7 @@ const featuredProjects = [
   },
   {
     title: "Valve interlock systems for NLNG Train 7",
-    image: "/images/service-photos/valve1.webp",
+    image: "/images/service-photos/Valve-Intrelock.webp",
     imageAlt: "Alcatraz valve interlock fitted to a valve on the NLNG Train 7 Project",
     client: "Saipem Contracting Nigeria and Daewoo",
     location: "NLNG Train 7 Project, Bonny Island",
@@ -518,7 +518,7 @@ const featuredProjects = [
   },
   {
     title: "Export line touchpoint remediation on the Bonga FPSO",
-    image: "/images/service-photos/marine.webp",
+    image: "/images/service-photos/Bongo.webp",
     imageAlt: "T Triangle crew on the Bonga FPSO deck during the export line touchpoint campaign",
     client: "Shell Nigeria Exploration and Production Company (SNEPCo)",
     location: "Bonga FPSO, offshore Nigeria",
@@ -531,7 +531,7 @@ const featuredProjects = [
   },
   {
     title: "Valve and equipment supply to the Bonga FPSO",
-    image: "/images/service-photos/valve1.webp",
+    image: "/images/service-photos/Bongofspo.webp",
     imageAlt: "Actuated valves prepared for delivery to the Bonga FPSO",
     client: "Shell Nigeria Exploration and Production Company (SNEPCo)",
     location: "Bonga FPSO, offshore Nigeria",
@@ -544,7 +544,7 @@ const featuredProjects = [
   },
   {
     title: "Fabrication and hot dip galvanising for NLNG Train 7",
-    image: "/images/service-photos/const.webp",
+    image: "/images/service-photos/Gavinising.webp",
     imageAlt: "Fabrication and site installation works for the NLNG Train 7 Project",
     client: "Daewoo",
     location: "NLNG Train 7 Project, Bonny Island",
