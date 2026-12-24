@@ -3,8 +3,8 @@ import { useHead } from '#imports'
 import { ref } from 'vue'
 import { contact, featuredProjects, projectGroups } from '../../utils/site'
 
-const projectImages = Array.from({ length: 10 }, (_, index) => ({
-  src: `/images/service-photos/field${index + 1}.webp`,
+const projectImages = Array.from({ length: 15 }, (_, index) => ({
+  src: `/images/service-photos/${index < 10 ? 'field' : 'feild'}${index + 1}.webp`,
   alt: `T Triangle project image ${index + 1}`
 }))
 const galleryOpen = ref(false)
