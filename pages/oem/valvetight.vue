@@ -8,7 +8,7 @@ useHead({
   }],
   script: [{
     type: 'application/ld+json',
-    children: JSON.stringify({
+    innerHTML: JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: [
@@ -94,7 +94,7 @@ const faqs = [
 </script>
 
 <template>
-  <main>
+  <div>
     <nav aria-label="Breadcrumb" class="bg-brand-dark px-5 pt-32 text-xs font-semibold uppercase tracking-[.16em] text-white/55 sm:px-8">
       <div class="container-x border-b border-white/10 pb-5">
         <NuxtLink to="/oem" class="transition hover:text-white">Specialised OEM Services</NuxtLink>
@@ -263,5 +263,5 @@ const faqs = [
         </div>
       </div>
     </section>
-  </main>
+  </div>
 </template>

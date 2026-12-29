@@ -33,7 +33,21 @@ useHead(s.slug === 'equipment-rental' ? {
       })
     }
   ]
-} : { title: `${s.name} | T Triangle Limited` })
+} : {
+  title: `${s.name} | T Triangle Limited`,
+  meta: [{ name: 'description', content: s.short || s.intro?.slice(0, 160) }],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: s.name,
+      description: s.short || s.intro?.slice(0, 160),
+      provider: { '@type': 'Organization', name: 'T Triangle Limited', url: 'https://ttriangleltd.com' },
+      areaServed: ['Nigeria', 'Namibia', 'Angola']
+    })
+  }]
+})
 const related = services.filter(x => x.slug !== s.slug).slice(0, 3)
 </script>
 <template>

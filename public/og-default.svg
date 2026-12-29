@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#00251e"/>
+  <path d="M880 0h320v630H750z" fill="#ca3332"/>
+  <path d="M930 105l190 420H740z" fill="#fff"/>
+  <text x="80" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="72" font-weight="700">T TRIANGLE LIMITED</text>
+  <text x="80" y="365" fill="#fff" font-family="Arial,sans-serif" font-size="36">Engineering and technical solutions</text>
+  <text x="80" y="420" fill="#fff" opacity=".75" font-family="Arial,sans-serif" font-size="28">for critical operations across Africa</text>
+</svg>

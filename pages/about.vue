@@ -16,7 +16,7 @@ useHead({
         '@context': 'https://schema.org',
         '@type': 'Organization',
         name: 'T Triangle Limited',
-        url: 'https://ttriangle.com',
+        url: 'https://ttriangleltd.com',
         email: 'info@ttriangleltd.com',
         telephone: '+2349068186433',
         address: {
@@ -151,7 +151,7 @@ const faqs = [
 </script>
 
 <template>
-  <main>
+  <div>
     <section class="relative min-h-[620px] overflow-hidden bg-brand-dark text-white">
       <HeroArt />
       <div class="absolute inset-0 opacity-20" style="background-image:linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:80px 80px"></div>
@@ -383,5 +383,5 @@ const faqs = [
         </div>
       </div>
     </section>
-  </main>
+  </div>
 </template>

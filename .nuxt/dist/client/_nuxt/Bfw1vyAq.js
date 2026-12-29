@@ -1,0 +1,1 @@
+import{d as a,V as o,c as n,J as s,o as r}from"./DtP-9oWo.js";const l=a({__name:"valvetights",async setup(c){let e,t;return[e,t]=o(()=>s("/oem/valvetight",{replace:!0})),await e,t(),(_,i)=>(r(),n("div"))}});export{l as default};

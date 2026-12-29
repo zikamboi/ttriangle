@@ -52,8 +52,8 @@ useHead({
       title="Selected project work: engineering delivered for Nigeria's energy operators"
       text="From NLNG Train 7 to the Bonga and Usan FPSOs, T Triangle Limited delivers valve interlocks, safe isolation without shutdown, asset integrity, fabrication and specialist supply for operators and EPC contractors. These are some of the jobs our clients have trusted us with."
     >
-      <button type="button" class="btn btn-red mt-8" aria-haspopup="dialog" @click="galleryOpen = true">Project Images</button>
-      <NuxtLink to="/projects/all" class="btn btn-ghost mt-8">View All Projects</NuxtLink>
+      <button type="button" class="btn btn-red" aria-haspopup="dialog" @click="galleryOpen = true">Project Images</button>
+      <NuxtLink to="/projects/all" class="btn btn-ghost">View All Projects</NuxtLink>
     </PageHero>
     <section class="section">
       <div class="container-x">

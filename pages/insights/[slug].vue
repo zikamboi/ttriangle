@@ -10,7 +10,23 @@ const relatedInsights = computed(() => {
 
 useHead({
   title: `${insight.title} | T Triangle Insights`,
-  meta: [{ name: 'description', content: insight.excerpt }]
+  meta: [{ name: 'description', content: insight.excerpt }],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: insight.title,
+      description: insight.excerpt,
+      image: `https://ttriangleltd.com${insight.image}`,
+      author: {
+        '@type': 'Organization',
+        name: insight.author || 'T Triangle Limited'
+      },
+      publisher: { '@type': 'Organization', name: 'T Triangle Limited' },
+      datePublished: insight.publishedAt || '2026-12-28'
+    })
+  }]
 })
 </script>
 
@@ -21,6 +37,8 @@ useHead({
         <span>{{ insight.cat }}</span>
         <span aria-hidden="true">·</span>
         <span>{{ insight.readingTime }}</span>
+        <span aria-hidden="true">·</span>
+        <span>{{ insight.author || 'T Triangle Limited' }}</span>
       </div>
     </PageHero>
 

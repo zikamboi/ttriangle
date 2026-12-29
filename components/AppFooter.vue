@@ -8,15 +8,15 @@
         <NuxtLink to="/contact" class="btn btn-red mt-6">Request a Quote</NuxtLink>
       </div>
       <div>
-        <h4 class="mb-5 font-display text-lg font-bold uppercase tracking-wider text-white">Company</h4>
+        <h2 class="mb-5 font-display text-lg font-bold uppercase tracking-wider !text-white">Company</h2>
         <ul class="space-y-2.5"><li v-for="n in nav" :key="n.to"><NuxtLink :to="n.to" class="transition hover:text-white">{{ n.label }}</NuxtLink></li></ul>
       </div>
       <div>
-        <h4 class="mb-5 font-display text-lg font-bold uppercase tracking-wider text-white">Services</h4>
+        <h2 class="mb-5 font-display text-lg font-bold uppercase tracking-wider !text-white">Services</h2>
         <ul class="space-y-2.5"><li v-for="s in services" :key="s.slug"><NuxtLink :to="`/services/${s.slug}`" class="transition hover:text-white">{{ s.name.split(' (')[0] }}</NuxtLink></li></ul>
       </div>
       <div>
-        <h4 class="mb-5 font-display text-lg font-bold uppercase tracking-wider text-white">Offices</h4>
+        <h2 class="mb-5 font-display text-lg font-bold uppercase tracking-wider !text-white">Offices</h2>
         <p><strong class="text-white">Nigeria</strong><br />{{ contact.ng.address }}<br /><a :href="`tel:${contact.ng.phone.replace(/\s/g,'')}`" class="hover:text-white">{{ contact.ng.phone }}</a></p>
         <p class="mt-4"><strong class="text-white">Namibia</strong><br />{{ contact.na.address }}<br /><a :href="`tel:${contact.na.phone.replace(/\s/g,'')}`" class="hover:text-white">{{ contact.na.phone }}</a></p>
         <a :href="`mailto:${contact.email}`" class="mt-4 inline-block font-semibold text-white">{{ contact.email }}</a>

@@ -6,7 +6,7 @@ useHead({ title: 'More OEM & Technology Partners | T Triangle Limited' })
     <PageHero
       eyebrow="Our Partner Network"
       title="More OEM & technology partners."
-      text="Explore additional technology partners in our network. Visit our specialised OEM services page to view the six featured OEM profiles."
+      text="Explore additional technology partners in our network."
     />
     <section class="section">
       <div class="container-x">
@@ -22,7 +22,7 @@ useHead({ title: 'More OEM & Technology Partners | T Triangle Limited' })
         </div>
         <div class="mt-12 text-center">
           <p class="font-display text-2xl font-semibold uppercase text-brand">And many more.</p>
-          <NuxtLink to="/oem" class="btn btn-outline mt-6">Explore Specialised OEM Services</NuxtLink>
+          <NuxtLink to="/oem" class="btn btn-outline mt-6">View the six featured OEM profiles</NuxtLink>
         </div>
       </div>
     </section>

@@ -9,10 +9,10 @@
     "preview": "nuxt preview"
   },
   "dependencies": {
+    "nodemailer": "^6.9.0",
     "nuxt": "^3.14.0",
     "vue": "latest",
-    "vue-router": "latest",
-    "nodemailer": "^6.9.0"
+    "vue-router": "latest"
   },
   "devDependencies": {
     "@nuxtjs/tailwindcss": "^6.12.0",

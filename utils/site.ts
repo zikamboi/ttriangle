@@ -724,9 +724,11 @@ export const insights = [
     title: 'Preparing for a planned shutdown',
     cat: 'Project Insights',
     excerpt: 'A practical shutdown starts with a clear work scope, realistic priorities and early coordination of people, equipment and site requirements.',
-    readingTime: '6 min read',
-    image: '/images/service-photos/industrial.webp',
-    imageAlt: 'Industrial maintenance work area',
+    readingTime: '1 min read',
+    author: 'T Triangle Engineering Team',
+    publishedAt: '2026-12-28',
+    image: '/images/service-photos/LNG.webp',
+    imageAlt: 'Industrial LNG facility used for shutdown planning',
     sections: [
       {
         heading: 'Define the work before the window',

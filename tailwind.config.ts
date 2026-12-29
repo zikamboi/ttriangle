@@ -2,7 +2,7 @@ import type { Config } from 'tailwindcss'
 export default <Partial<Config>>{
   theme: {
     extend: {
-      colors: { brand: { DEFAULT: '#205043', dark: '#00251e', red: '#ca3332', mist: '#f2f6f4' } },
+      colors: { brand: { DEFAULT: '#205043', dark: '#00251e', red: '#b52b2a', mist: '#f2f6f4' } },
       fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], display: ['"Barlow Condensed"', 'Inter', 'sans-serif'] },
       keyframes: {
         float: { '0%,100%': { transform: 'translateY(0) rotate(0deg)' }, '50%': { transform: 'translateY(-18px) rotate(3deg)' } },

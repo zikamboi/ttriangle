@@ -3,7 +3,7 @@ import { Server } from 'node:http';
 import { resolve, dirname, join } from 'node:path';
 import nodeCrypto from 'node:crypto';
 import { parentPort, threadId } from 'node:worker_threads';
-import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, createError, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, getResponseHeader, removeResponseHeader, getQuery as getQuery$1, getRequestWebStream, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getResponseStatus, getRouterParam, readBody, getRequestIP, readMultipartFormData, getResponseStatusText } from 'file://C:/Users/USER/Downloads/General%20Triangle/tt3/ttriangle-website/ttriangle/node_modules/h3/dist/index.mjs';
+import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, createError, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, getResponseHeader, removeResponseHeader, getQuery as getQuery$1, getRequestWebStream, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getResponseStatus, getRouterParam, readBody, getRequestIP, readMultipartFormData, setHeader, getResponseStatusText } from 'file://C:/Users/USER/Downloads/General%20Triangle/tt3/ttriangle-website/ttriangle/node_modules/h3/dist/index.mjs';
 import { escapeHtml } from 'file://C:/Users/USER/Downloads/General%20Triangle/tt3/ttriangle-website/ttriangle/node_modules/@vue/shared/dist/shared.cjs.js';
 import viteNodeEntry_mjs from 'file://C:/Users/USER/Downloads/General%20Triangle/tt3/ttriangle-website/ttriangle/node_modules/@nuxt/vite-builder/dist/vite-node-entry.mjs';
 import { viteNodeFetch } from 'file://C:/Users/USER/Downloads/General%20Triangle/tt3/ttriangle-website/ttriangle/node_modules/@nuxt/vite-builder/dist/vite-node.mjs';
@@ -654,7 +654,7 @@ const _inlineRuntimeConfig = {
     }
   },
   "public": {
-    "siteUrl": "https://ttriangle.com",
+    "siteUrl": "https://ttriangleltd.com",
     "gaId": "",
     "gadsId": "",
     "gadsLeadLabel": "",
@@ -2072,7 +2072,7 @@ const _ZISlhNtpAIfaQb1IfT6hKUSQToaefAfOrD5U5S9rw0M = (function(nitro) {
 
 const rootDir = "C:/Users/USER/Downloads/General Triangle/tt3/ttriangle-website/ttriangle";
 
-const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"},{"name":"description","content":"T Triangle Limited supports industrial operators with specialised equipment, engineering services and technical solutions."},{"name":"theme-color","content":"#00251e"}],"link":[{"rel":"preconnect","href":"https://fonts.googleapis.com"},{"rel":"preconnect","href":"https://fonts.gstatic.com","crossorigin":""},{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"en"},"title":"T Triangle Limited | Engineering & Technical Solutions"};
+const appHead = {"meta":[{"name":"viewport","content":"width=device-width, initial-scale=1"},{"charset":"utf-8"},{"name":"theme-color","content":"#00251e"}],"link":[{"rel":"icon","type":"image/svg+xml","href":"/favicon.svg"},{"rel":"icon","href":"/favicon.ico","sizes":"any"},{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"},{"rel":"preconnect","href":"https://fonts.googleapis.com"},{"rel":"preconnect","href":"https://fonts.gstatic.com","crossorigin":""},{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"en"},"title":"T Triangle Limited | Engineering & Technical Solutions"};
 
 const appRootTag = "div";
 
@@ -2839,12 +2839,14 @@ async function getIslandContext(event) {
 
 const _lazy_bc0PAS = () => Promise.resolve().then(function () { return chat_post$1; });
 const _lazy_O5XeCu = () => Promise.resolve().then(function () { return enquiry_post$1; });
+const _lazy_dCy5DQ = () => Promise.resolve().then(function () { return sitemap_xml$1; });
 const _lazy_btSMuc = () => Promise.resolve().then(function () { return renderer; });
 
 const handlers = [
   { route: '', handler: _vhY9iU, lazy: false, middleware: true, method: undefined },
   { route: '/api/chat', handler: _lazy_bc0PAS, lazy: true, middleware: false, method: "post" },
   { route: '/api/enquiry', handler: _lazy_O5XeCu, lazy: true, middleware: false, method: "post" },
+  { route: '/sitemap.xml', handler: _lazy_dCy5DQ, lazy: true, middleware: false, method: undefined },
   { route: '/__nuxt_error', handler: _lazy_btSMuc, lazy: true, middleware: false, method: undefined },
   { route: '/__nuxt_island/**', handler: handler$1, lazy: false, middleware: false, method: undefined },
   { route: '/**', handler: _lazy_btSMuc, lazy: true, middleware: false, method: undefined }
@@ -3821,6 +3823,225 @@ Array.from({ length: 19 }, (_, index) => {
   };
 });
 const markets = ["Oil & Gas", "Energy & Power", "Industrial & Manufacturing", "Marine & Offshore", "Construction & Process Industries"];
+const insights = [
+  {
+    slug: "signs-an-industrial-valve-needs-attention",
+    title: "Five signs an industrial valve needs attention",
+    cat: "Maintenance & Reliability",
+    excerpt: "Leakage, changing response and unusual noise can all point to a valve issue. Learn what to observe before planning the next step.",
+    readingTime: "5 min read",
+    image: "/images/service-photos/valve1.webp",
+    imageAlt: "Industrial valve equipment",
+    featured: true,
+    sections: [
+      {
+        heading: "Look for changes, not just failures",
+        paragraphs: [
+          "A valve can show warning signs well before it stops working. External leakage, a change in control response, unusual vibration or noise, corrosion, and a rising actuator effort are all reasons to take a closer look.",
+          "A single symptom does not identify the cause. The same change can come from the valve, actuator, instrument signal, process conditions or connected piping."
+        ]
+      },
+      {
+        heading: "Put the observation in context",
+        paragraphs: [
+          "Record when the issue occurs, the valve position, process conditions and any recent maintenance or operating changes. Compare the behaviour with available trends and equipment records.",
+          "Do not adjust or inspect equipment in service unless the approved operating procedure allows it. Isolation, access and inspection should follow site safety requirements."
+        ]
+      },
+      {
+        heading: "Turn observations into a maintenance plan",
+        paragraphs: [
+          "Clear observations help maintenance teams decide whether to monitor, inspect, repair or replace a valve. Include the valve tag, service, symptom, frequency and any supporting photographs or instrument data in the work request."
+        ]
+      }
+    ],
+    takeaways: [
+      "Record symptoms with time and process context.",
+      "Check actuator, controls and piping as well as the valve.",
+      "Follow approved site procedures before intervention."
+    ]
+  },
+  {
+    slug: "preparing-for-a-planned-shutdown",
+    title: "Preparing for a planned shutdown",
+    cat: "Project Insights",
+    excerpt: "A practical shutdown starts with a clear work scope, realistic priorities and early coordination of people, equipment and site requirements.",
+    readingTime: "1 min read",
+    author: "T Triangle Engineering Team",
+    publishedAt: "2026-12-28",
+    image: "/images/service-photos/LNG.webp",
+    imageAlt: "Industrial LNG facility used for shutdown planning",
+    sections: [
+      {
+        heading: "Define the work before the window",
+        paragraphs: [
+          "Collect equipment lists, inspection findings, maintenance requests and known defects early. Turn them into work packs that describe the task, required resources, tools, parts, access and acceptance criteria.",
+          "Separate critical work from tasks that can safely be deferred. A prioritised scope helps teams protect the shutdown window when conditions change."
+        ]
+      },
+      {
+        heading: "Coordinate constraints and dependencies",
+        paragraphs: [
+          "Review long-lead parts, specialist support, lifting or access needs, permits and isolation requirements. Identify which tasks depend on other work being completed first and share those dependencies with the planning team.",
+          "Confirm responsibilities and communication routes across operations, maintenance, contractors and suppliers before work begins."
+        ]
+      },
+      {
+        heading: "Plan for a controlled return to service",
+        paragraphs: [
+          "Include inspection, testing, documentation and handover in the schedule\u2014not only repair activities. The required checks and sign-offs should be agreed with the responsible site team and applicable procedures."
+        ]
+      }
+    ],
+    takeaways: [
+      "Build work packs around scope, resources and acceptance criteria.",
+      "Resolve access, parts and specialist-support needs early.",
+      "Schedule testing and handover as part of the shutdown plan."
+    ]
+  },
+  {
+    slug: "what-is-pipeline-pigging",
+    title: "What is pipeline pigging?",
+    cat: "Technology Explained",
+    excerpt: "Pipeline pigs can support cleaning, product separation and inspection. The right tool depends on the line, the task and the operating conditions.",
+    readingTime: "5 min read",
+    image: "/images/service-photos/fluid1.webp",
+    imageAlt: "Pipeline and fluid transfer equipment",
+    sections: [
+      {
+        heading: "A tool that travels through the line",
+        paragraphs: [
+          "A pipeline pig is a device introduced into a pipeline and moved by the flow or another approved method. Depending on its design and the job, it may remove deposits, separate batches, displace product or collect inspection data.",
+          "Pigging is not suitable for every line. Internal restrictions, bends, valves, branches, changes in diameter and the condition of the line all affect whether a tool can pass safely."
+        ]
+      },
+      {
+        heading: "Match the pig to the purpose",
+        paragraphs: [
+          "Cleaning, batching and inspection have different requirements. Tool type, materials, sealing elements and instrumentation should be selected for the pipeline geometry, transported product, pressure and temperature limits, and the intended result."
+        ]
+      },
+      {
+        heading: "Plan the complete operation",
+        paragraphs: [
+          "A pigging plan considers launch and receive facilities, line isolation, communication, monitoring, product handling and contingency arrangements. Use the site-approved procedure and specialist assessment for the specific line."
+        ]
+      }
+    ],
+    takeaways: [
+      "Start with the objective: clean, separate, displace or inspect.",
+      "Check line geometry and operating limits before tool selection.",
+      "Plan launch, receipt, monitoring and contingencies together."
+    ]
+  },
+  {
+    slug: "why-flange-leaks-occur",
+    title: "Why flange leaks occur",
+    cat: "Technical Articles",
+    excerpt: "Flange leakage can involve gasket condition, joint assembly, alignment or operating changes. Treat the cause\u2014not just the visible leak.",
+    readingTime: "6 min read",
+    image: "/images/service-photos/flange2.webp",
+    imageAlt: "Industrial flange and pipework",
+    sections: [
+      {
+        heading: "The joint has to work as a system",
+        paragraphs: [
+          "A flanged joint depends on compatible components assembled in a controlled way. Gasket selection, flange-face condition, alignment, fastener condition and the applied bolt load all influence sealing performance.",
+          "Temperature or pressure changes, vibration, corrosion and pipe movement can also affect a joint during service."
+        ]
+      },
+      {
+        heading: "Investigate before re-tightening",
+        paragraphs: [
+          "A visible leak does not reveal the underlying cause. Re-tightening a pressurised joint without an approved procedure can create additional risk and may damage the joint or expose personnel to the process fluid.",
+          "Follow site leak-response and isolation procedures. Record the service, joint details, operating conditions and any recent assembly or maintenance work for a planned assessment."
+        ]
+      },
+      {
+        heading: "Improve reliability at reassembly",
+        paragraphs: [
+          "When the joint is safely available for work, inspect the flange faces and fasteners, confirm component compatibility and use an approved assembly method. Documenting materials, method and inspection results supports future troubleshooting."
+        ]
+      }
+    ],
+    takeaways: [
+      "Consider gasket, flange faces, alignment and bolting together.",
+      "Do not treat re-tightening as a universal leak fix.",
+      "Use approved isolation and assembly procedures."
+    ]
+  },
+  {
+    slug: "when-controlled-bolting-is-used",
+    title: "When is controlled bolting used?",
+    cat: "Technology Explained",
+    excerpt: "Controlled bolting methods help achieve a specified joint load where accuracy, repeatability or access make conventional tightening unsuitable.",
+    readingTime: "5 min read",
+    image: "/images/service-photos/bolt1.webp",
+    imageAlt: "Industrial bolting and torquing equipment",
+    sections: [
+      {
+        heading: "When repeatability matters",
+        paragraphs: [
+          "Controlled bolting may be considered for critical joints, large fasteners, limited access or applications where a defined and repeatable assembly method is required.",
+          "Torque tools, hydraulic tensioners and other methods each have different operating principles and constraints. The choice should reflect the joint design and approved engineering requirements."
+        ]
+      },
+      {
+        heading: "What the selection depends on",
+        paragraphs: [
+          "Useful information includes fastener size and grade, joint configuration, target load or torque, lubrication, available access, tool clearance and site conditions. The responsible engineer or procedure should define the required values and sequence."
+        ]
+      },
+      {
+        heading: "Control the method as well as the tool",
+        paragraphs: [
+          "Correct tool condition, calibration status, operator competence, tightening sequence and recording are all part of a controlled bolting activity. Follow the project specification and equipment instructions for the application."
+        ]
+      }
+    ],
+    takeaways: [
+      "Select the method from the joint requirements, not convenience alone.",
+      "Use specified loads, sequences and suitable tools.",
+      "Record the method and results for traceability."
+    ]
+  },
+  {
+    slug: "preventive-versus-reactive-maintenance",
+    title: "Preventive vs reactive maintenance",
+    cat: "Maintenance & Reliability",
+    excerpt: "Compare planned maintenance with responding after a failure, and see how asset criticality and condition can guide a balanced approach.",
+    readingTime: "5 min read",
+    image: "/images/service-photos/safe2.webp",
+    imageAlt: "Industrial equipment prepared for maintenance",
+    sections: [
+      {
+        heading: "Two different responses to equipment risk",
+        paragraphs: [
+          "Preventive maintenance is planned before a known failure point or at a defined interval. Reactive maintenance is carried out after a fault or failure has occurred.",
+          "Neither approach fits every asset. The consequences of failure, available condition information, maintenance access and the cost of intervention all matter."
+        ]
+      },
+      {
+        heading: "Use criticality and evidence",
+        paragraphs: [
+          "For equipment with significant safety, environmental or operational consequences, a planned inspection or maintenance strategy may reduce exposure to unexpected failure. For low-consequence items, a simpler approach may be appropriate.",
+          "Condition monitoring, maintenance history and failure data can help refine task intervals and identify when a plan is no longer effective."
+        ]
+      },
+      {
+        heading: "Review the strategy over time",
+        paragraphs: [
+          "Track recurring faults, downtime, parts use and work-order findings. Use these records to adjust the strategy with the responsible engineering and operations teams."
+        ]
+      }
+    ],
+    takeaways: [
+      "Choose a strategy based on failure consequences and evidence.",
+      "Review maintenance intervals when condition or operating duty changes.",
+      "Use work history to improve the plan over time."
+    ]
+  }
+];
 
 const hits = /* @__PURE__ */ new Map();
 const chat_post = defineEventHandler(async (event) => {
@@ -3927,6 +4148,43 @@ const enquiry_post = defineEventHandler(async (event) => {
 const enquiry_post$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
   __proto__: null,
   default: enquiry_post
+}, Symbol.toStringTag, { value: 'Module' }));
+
+const sitemap_xml = defineEventHandler((event) => {
+  setHeader(event, "Content-Type", "application/xml");
+  const paths = [
+    "/",
+    "/about",
+    "/services",
+    "/oem",
+    "/projects",
+    "/projects/all",
+    "/partners",
+    "/insights",
+    "/contact",
+    "/privacy",
+    ...services.map((service) => `/services/${service.slug}`),
+    ...insights.map((insight) => `/insights/${insight.slug}`),
+    "/oem/alcatraz",
+    "/oem/dkme",
+    "/oem/izomax",
+    "/oem/modec",
+    "/oem/ovolifts",
+    "/oem/valvetight"
+  ];
+  const urls = [...new Set(paths)].map((path) => {
+    const location = `https://ttriangleltd.com${path}`;
+    return `  <url><loc>${location}</loc><changefreq>${path === "/" ? "weekly" : "monthly"}</changefreq><priority>${path === "/" ? "1.0" : "0.7"}</priority></url>`;
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls}
+</urlset>`;
+});
+
+const sitemap_xml$1 = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
+  __proto__: null,
+  default: sitemap_xml
 }, Symbol.toStringTag, { value: 'Module' }));
 
 function renderPayloadResponse(ssrContext) {

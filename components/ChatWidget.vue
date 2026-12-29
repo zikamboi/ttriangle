@@ -3,6 +3,7 @@ type Msg = { role: 'user' | 'assistant'; content: string }
 const open = ref(false), loading = ref(false), input = ref('')
 const box = ref<HTMLElement>()
 const msgs = ref<Msg[]>([{ role: 'assistant', content: 'Hello! I\'m the T Triangle assistant. Ask me about our services, specialised OEM solutions, or how to send an enquiry.' }])
+const route = useRoute()
 const ideas = ['What services do you offer?', 'How do I request a quote?', 'What should I include in an enquiry?']
 watch(open, v => v && trackEvent('chat_open'))
 async function send(text = input.value) {
@@ -24,7 +25,7 @@ async function scroll() { await nextTick(); box.value?.scrollTo({ top: box.value
   <!-- Teleported to <body> with inline positioning so no parent or CSS can hide it -->
   <ClientOnly>
     <Teleport to="body">
-      <div style="position:fixed;right:20px;bottom:20px;z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:14px">
+      <div :class="{ 'landing-chat': route.path.startsWith('/lp/') }" style="position:fixed;right:20px;bottom:20px;z-index:9999;display:flex;flex-direction:column;align-items:flex-end;gap:14px">
         <Transition name="page">
           <div v-if="open" class="flex h-[30rem] w-[calc(100vw-2.5rem)] max-w-sm flex-col overflow-hidden bg-white shadow-2xl ring-1 ring-black/10">
             <div class="flex items-center justify-between bg-brand-dark px-5 py-4 text-white">
@@ -48,7 +49,7 @@ async function scroll() { await nextTick(); box.value?.scrollTo({ top: box.value
         </Transition>
         <button type="button" @click="open = !open" aria-label="Chat with us"
           style="position:relative;width:60px;height:60px;border-radius:9999px;background:#ca3332;color:#fff;border:0;cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 30px rgba(202,51,50,.45)">
-          <span v-if="!open" class="absolute inset-0 animate-ping rounded-full bg-brand-red/40"></span>
+          <span v-if="!open" class="absolute inset-1 animate-ping rounded-full bg-brand-red/40"></span>
           <svg v-if="!open" class="relative" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-5.5A8 8 0 1 1 21 12z" /></svg>
           <svg v-else class="relative" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
         </button>
